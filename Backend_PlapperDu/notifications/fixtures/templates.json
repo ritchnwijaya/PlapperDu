@@ -1,0 +1,24 @@
+[
+{
+    "model": "notifications.notificationtemplate",
+    "pk": 1,
+    "fields": {
+        "code": "next-module",
+        "subject_de": "Wir vermissen dich! Dein nächster Schritt: {module_de}",
+        "subject_en": "We miss you! Your next step: {module_en}",
+        "body_de": "Hallo {username}, [For English version, please see below.]\r\n\r\nbereit für das nächste Level? Du hast bereits tolle Fortschritte gemacht! Dein Modul '{module_de}' wartet darauf, von dir entdeckt zu werden. Schau doch mal wieder rein und mach da weiter, wo du aufgehört hast.",
+        "body_en": "Hi {username},\r\n\r\nReady for the next level? You've already made great progress! Your module '{module_en}' is waiting to be discovered. Come back and pick up right where you left off."
+    }
+},
+{
+    "model": "notifications.notificationtemplate",
+    "pk": 2,
+    "fields": {
+        "code": "step-reminder",
+        "subject_de": "Fortschritt Erinnerung: {module_de}",
+        "subject_en": "Progress Reminder: {module_en}",
+        "body_de": "Hallo {username}, \r\n\r\ndu bist fast fertig mit dem Modul '{module_de}'! Dir fehlt nur noch der Schritt: '{step_de}'. Schau doch mal wieder rein, um das Modul abzuschließen.",
+        "body_en": "Hi {username},\r\n\r\nYou are almost done with the module '{module_en}'! You just need to complete the step: '{step_en}'. Log back in to finish your progress."
+    }
+}
+]

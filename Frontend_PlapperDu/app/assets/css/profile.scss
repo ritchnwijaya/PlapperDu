@@ -1,0 +1,77 @@
+// assets/scss/profile.scss
+
+$color-brand: var(--brand-blue);
+$color-brand-hover: var(--brand-blue-hover);
+$color-text-main: var(--text-main);
+$color-text-muted: var(--text-grey);
+$color-border: #d9e0f2;
+$radius: 1rem;
+
+.profile-card {
+  background: var(--white);
+  padding: 1.75rem 2rem;
+  border-radius: var(--radius-card);
+  margin-bottom: 1.25rem;
+  border: 1px solid $color-border;
+  box-shadow: var(--shadow-soft);
+
+  &__title {
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: $color-text-main;
+    margin: 0;
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  &__divider {
+    border: 0;
+    border-top: 1px solid $color-border;
+    margin: 1.5rem 0 1rem 0;
+  }
+
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+}
+
+.btn {
+  width: 100%;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 0.95rem;
+  border-radius: var(--radius-btn);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  padding: 0 1.5rem;
+
+  &__icon { margin-right: 0.5rem; font-size: 1.2rem; }
+
+  &--primary {
+    background-color: var(--brand-blue);
+    color: white;
+    border: none;
+    &:hover { background-color: $color-brand-hover; }
+  }
+
+  &--secondary {
+    background-color: var(--white);
+    color: $color-brand;
+    border: 1px solid var(--brand-blue);
+    &:hover { background-color: #eef3ff; }
+  }
+}
+
+// Media Query for both
+@media (min-width: 37.5rem) {
+  .btn { width: auto; }
+}

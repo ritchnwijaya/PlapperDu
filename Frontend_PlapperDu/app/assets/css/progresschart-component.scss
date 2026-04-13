@@ -1,0 +1,104 @@
+.chart-wrapper {
+    background: white;
+    padding: 25px 20px;
+    border-radius: 12px;
+    border: 1px solid #eee;
+    margin-bottom: 30px;
+    margin-top: 15px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.chart-controls {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 25px;
+    justify-content: center;
+    flex-wrap: wrap;
+    background-color: #f8f9fa; 
+    padding: 6px;
+    margin-top: 0.7rem;
+    margin-bottom: 0.7rem;
+    border-radius: 12px;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+
+    button {
+        padding: 8px 16px;
+        border: none;
+        background: transparent;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 0.9rem;
+        font-weight: 600;
+        color: #666;
+        transition: all 0.2s ease;
+
+        &:hover {
+            color: #333;
+            background: rgba(0,0,0,0.03);
+        }
+
+        &.active {
+            background: white;
+            color: #333;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+            transform: translateY(-1px);
+        }
+    }
+}
+
+.mini-stats {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 0.95rem;
+    color: #555;
+    display: table;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.wordslearnt {
+    color: #2e7d32;
+    font-weight: 800;
+    font-size: 1.1rem;
+}
+
+.canvas-container {
+    height: 320px;
+    position: relative;
+    width: 100%;
+}
+
+.info-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;     
+    text-align: center;
+    background-color: #f9f9f9; 
+    border-radius: 12px;
+    padding: 40px 20px;
+    border: 1px dashed #ddd; 
+    color: #777;
+
+    p {
+        margin: 5px 0;
+        line-height: 1.5;
+    }
+
+    strong {
+        color: #333;
+        font-size: 1.1rem;
+        margin-bottom: 5px;
+        display: block;
+    }
+}
+
+.loading { 
+    text-align: center; 
+    color: #999; 
+    padding: 40px; 
+    font-style: italic;
+}

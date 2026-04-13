@@ -1,0 +1,883 @@
+{
+  "auth": {
+    "title": {
+      "signup": "Sign Up",
+      "login": "Login"
+    },
+    "language": {
+      "german": "German",
+      "english": "English"
+    },
+    "errorPrefix": "Error:",
+    "emailLabel": "Email:",
+    "usernameLabel": "Username:",
+    "passwordLabel": "Password:",
+    "newPassword": "New Password:",
+    "confirmPassword": "Confirm Password:",
+    "checkEmail": "Registration successful. Please check your email to verify your account.",
+    "setPassword":"Set New Password",
+    "passReset":"Password successfully changed!",
+    "setText":"Enter and confirm your new password to regain access.",
+    "wrong":"Unfortunately, your username or password was incorrect. Please double-check your username or password again.",
+    "resetSent":"Reset link has been sent.",
+    "invalid":"Invalid or missing reset token. Please check your email link.",
+    "invalidLink":"You have an invalid verification link.",
+    "notFound":"Please ensure that the email address is already registered.",
+    "AccountVerification":"Account Verification",
+    "Authprocess":"Verifying your account...",
+    "AuthError":"Authentification Error",
+    "ErrorText":"Unfortunately there has been a problem. Your Email Address could not be verified because: ",
+    "Resend":"Resend Activation Email",
+    "AuthSuccess":"Authentification Successful",
+    "SuccessText":"Congratulations! Your account has been verified and activated!",
+    "ClickLogin":"Click here to Login",    
+    "enterEmail":"Enter your email here",
+    "resendVerify":"A new activation link has been sent to your email.",
+
+    "passwordHint": "Must be at least 8 characters long.",
+    "forgetPassword": "Forgot Password?",
+    "forgetText": "Forgot Your Password?",
+    "linkText": "Enter your email and we will send you a link to reset your password.",
+    "send": "Send Link",
+    "back": "← Back to Login",
+    "loading": {
+      "signup": "Registration in progress...",
+      "login": "Connecting..."
+    },
+    "button": {
+      "signup": "Register Now",
+      "login": "Login"
+    },
+    "link": {
+      "alreadyRegistered": "Already Registered?",
+      "goToLogin": "Go to Login",
+      "noAccountYet": "No account yet?",
+      "goToSignup": "Register Now"
+    },
+    "validation": {
+      "signup": "Please fill in all required fields (Password min. 8 characters).",
+      "login": "Please enter both username and password."
+    }
+  },
+  "navigationBar": {
+    "LearnIcon": "Learn",
+    "ProgressIcon": "Progress",
+    "ProfileIcon": "Profile",
+    "HomeIcon": "Home",
+    "TrainIcon": "Challenges",
+    "sectionCurrent": "Current Week",
+    "sectionSelected": "Your Selected Challenges",
+    "sectionAll": "All Challenges",
+    "challenge": {
+      "title": "Challenges",
+      "practicedToday": "Done!",
+      "practicedQuestion": "Practiced today?",
+      "daysLeft": "d",
+      "hoursLeft": "h",
+      "viewDetails": "Flip",
+      
+      "instructions": "Your Task:",
+      "tips": "Tips & Tricks:",
+      "practiceWeek": "Practice this week",
+      "repeatWeek": "Repeat this week",
+      "completeQuestion": "Completed?",
+      "moduleRecommendation": "Recommendation: Review Module",
+      "goToModule": "Go to Module",
+      "back": "Flip",
+      "saving": "Saving...",
+      "complete": "Complete",
+      "ratingLabels": ["Hard", "Could be better", "Okay", "Good", "Super!"],
+      "yes": "Yes",
+      "confirm": "Confirm",
+      "greatJob": "Come back tomorrow!"
+    },
+    "introText": "Here you will find a new challenge every week. put your knowledge into practice and practice speaking with your child regularly.",
+    "pageTitle": "Challenges"
+  },
+  "dashboard": {
+    "days": "days",
+    "greeting": "Hello",
+    "greeting2": "Ready to study?",
+    "greeting3": "Welcome back",
+    "forYou": "For you",
+    "Loading":"Loading tasks...",
+    "apply": {
+      "title": "Apply Knowledge",
+      "tag": "Apply",
+      "subtitle": "Put what you've learned into practice in daily life. The next module will be unlocked soon.",
+      "unlockIn": "Unlocks in: ",
+      "action": "To Task"
+    },
+    "practice": {
+      "tag": "Challenges",
+      "subtitle": "Practice every day to grow together!",
+      "action": "Go to Practice",
+      "doneMessage": "Good work, come back tomorrow.",
+      "reviewAction": "View Challenge"
+    },
+    "assessment": {
+      "tag": "Test",
+      "subtitle": "Complete the language test to determine the current status.",
+      "endsIn": "Ends in:",
+      "action": "Start Test"
+    },
+    "vocab": {
+      "title": "Learned something new?",
+      "tag": "Daily",
+      "subtitle": "Add new words.",
+      "action": "Add Now"
+    },
+    "diary": {
+      "title": "Language Moments?",
+      "tag": "Daily",
+      "subtitle": "Record special experiences.",
+      "action": "Entry"
+    },
+    "milestones": {
+      "yourMilestones":"Your Milestones",
+      "childMilestones":"Child Development Milestones",
+      "milestones":"Milestones",
+      "all":"All Milestones",
+      "expired":"Expired",
+      "notAvailable":"Not available anymore",
+      "progress":"Your progress",
+      "subtitle":"Your achievements and goals at a glance",
+      "load":"Loading achievements...",
+      "reached":"Achievements reached",
+      "vocabulary": "First Words",
+      "sentences": "First Word Combinations",
+      "module": "Learning",
+      "exercise": "Challenges",
+      "streak": "Challenges Streak",
+      "diary": "Language Diary",
+      "assessment": "Language Test"
+    }
+  },
+  "home": {
+    "heading": "Get started",
+    "cta": "Create your account",
+    "ctaHint": "Begin with signup, then we guide you straight into onboarding",
+    "loginCta": "Already registered? Log in",
+    "loginCtaHint": "Jump back in and continue your onboarding"
+  },
+  "onboarding": {
+    "title": "Onboarding – Language Development",
+    "intro": "Answer a few questions so we can better understand your child.",
+    "submit": "Save and start",
+    "loading": "Saving...",
+    "success": "Onboarding saved successfully.",
+    "error": "Could not save right now. Please try again later.",
+    "validation": "Please complete all required fields before continuing.",
+    "configError": "API base URL is not configured. Please contact support.",
+    "currentChild": "Child {number}",
+    "submitAndAdd": "Save and add another child",
+    "readyForNext": "Saved. Please add the next child.",
+    "childSaved": "{name} saved.",
+    "sections": {
+      "basic": "Basic information",
+      "development": "Language level",
+      "family": "Family background"
+    },
+    "fields": {
+      "childName": {
+        "label": "Child's name",
+        "placeholder": "e.g. Mia"
+      },
+      "birthdate": {
+        "label": "Child's date of birth",
+        "placeholder": "Select a date"
+      },
+      "languages": {
+        "label": "Which languages are spoken at home?",
+        "placeholder": "Select a language",
+        "addAnother": "Add another language",
+        "remove": "Remove language"
+      },
+      "mainLanguage": {
+        "label": "Which language does your child speak most often?",
+        "placeholder": "e.g. German"
+      },
+      "vocabCount": {
+        "label": "Roughly how many words does your child speak?"
+      },
+      "twoWordSentences": {
+        "label": "Does your child build two-word sentences?",
+        "info": "For example, combining words that belong together like \"more juice\" or \"mummy come\"."
+      },
+      "understanding": {
+        "label": "Can your child understand simple requests?",
+        "info": "E.g. understanding \"please get your shoes\" without extra gestures."
+      }
+    },
+    "options": {
+      "gender": {
+        "skip": "Skip",
+        "male": "male",
+        "female": "female",
+        "diverse": "diverse"
+      },
+      "boolean": {
+        "yes": "Yes",
+        "no": "No"
+      },
+      "booleanExtended": {
+        "yes": "Yes",
+        "no": "No",
+        "unsure": "Unsure"
+      },
+      "weeksEarly": {
+        "oneToTwo": "1–2 weeks",
+        "threeToFour": "3–4 weeks",
+        "moreThanFour": "More than 4 weeks",
+        "unsure": "Don't know"
+      },
+      "vocabCount": {
+        "none": "None yet",
+        "oneToTen": "1–10 words",
+        "tenToFifty": "10–50 words",
+        "moreThanFifty": "More than 50 words"
+      },
+      "languages": {
+        "de": "German",
+        "en": "English",
+        "ar": "Arabic",
+        "vi": "Vietnamese"
+      }
+    }
+  },
+  "parentOnboarding": {
+    "title": "Welcome, parents!",
+    "intro": "We need a few details from you before we guide you through your child's onboarding.",
+    "submit": "Continue to child onboarding",
+    "success": "Thanks! We saved your info and will now open the child onboarding.",
+    "error": "We could not save your details. Please try again.",
+    "validation": "Please share your name and how you are related.",
+    "flowCheck": {
+      "title": "Preparing onboarding",
+      "loading": "Checking where to continue...",
+      "error": "We could not check your onboarding status. Please try again.",
+      "redirect": "Status found. Redirecting you now..."
+    },
+    "fields": {
+      "caregiverName": {
+        "label": "Your name",
+        "placeholder": "e.g. Alex Müller"
+      },
+      "relationship": {
+        "label": "I am",
+        "placeholder": "Select a role",
+        "options": {
+          "mother": "Mother",
+          "father": "Father",
+          "guardian": "Guardian",
+          "other": "Other caregiver"
+        }
+      },
+      "goals": {
+        "label": "What do you want to achieve?",
+        "placeholder": "Optional: Share your goals or concerns"
+      }
+    },
+    "familyChoice": {
+      "title": "Setup your Family",
+      "hint": "Create a new family space or join an existing one.",
+      "create": {
+        "title": "Create New Family",
+        "desc": "Start a new family group where you can add children and invite others."
+      },
+      "join": {
+        "title": "Join Existing Family",
+        "desc": "Enter the invite code shared with you to join a family."
+      },
+      "nameLabel": "Family Name",
+      "namePlaceholder": "e.g. The Smiths",
+      "nameRequired": "Please enter a family name.",
+      "codeLabel": "Invite Code",
+      "codePlaceholder": "Enter code here",
+      "codeRequired": "Please enter the invite code."
+    }
+  },
+  "profile": {
+    "details": {
+      "username": "Username",
+      "email": "Email Address",
+      "edit":"Edit"
+    },
+    "family": {
+      "inviteCodeTitle": "Invite Code",
+      "inviteCodeHint": "Share this code with new members.",
+      "inviteCopied": "Code copied.",
+      "addPersonBtn": "Add Person",
+      "manageBtn": "Manage Family",
+      "Member":"Mitglieder",
+      "current": "My Family",
+      "join": "Add Family",
+      "joinTitle": "Join Family",
+      "joinDescription": "Enter a family code to join.",
+      "joinPlaceholder": "Enter invite code",
+      "joinSubmit": "Join",
+      "joinError": "Failed to join.",
+      "addPersonModalTitle": "Add Person",
+      "role": "Role",
+      "generateInvite": "Create Invite Code",
+      "changeRole":"Change Role",
+      "noFamily": "No family selected.",
+      "noPermission": "No permission to invite.",
+      "roleLabel": "Role",
+      "permissionsTitle": "Permissions",
+      "permissions": {
+        "add_child": "Add child",
+        "change_child": "Edit child",
+        "delete_child": "Delete child",
+        "manage_children": "Manage children",
+        "change_family": "Edit family",
+        "delete_family": "Delete family",
+        "add_familyinvite": "Create family invites",
+        "view_familyinvite": "View family invites",
+        "manage_family": "Manage family",
+        "remove_familymember": "Remove member",
+        "delete_familymember": "Delete member"
+      },
+      "removeConfirm": "Remove Member?",
+      "defaultMemberName": "Member",
+      "removeError": "Failed to remove member.",
+      "switch": "Switch Family",
+      "create": "Create Family",
+      "createTitle": "Create New Family",
+      "createDescription": "Enter a name for your new family.",
+      "createPlaceholder": "Family name",
+      "createSubmit": "Create",
+      "createError": "Failed to create family.",
+      "leaveFamily": "Leave Family",
+      "leaveConfirm": "Are you sure you want to leave this family?",
+      "leaveError": "Could not leave family."
+    },
+    "logoutButton": {
+      "label": "Log Out"
+    },
+    "logout": "Log Out",
+    "children": {
+      "deleteError": "Failed to delete child.",
+      "deleteConfirm": "Delete child?",
+      "editAction": "Edit",
+      "menuLabel": "Actions",
+      "editTitle": "Edit child",
+      "editNameLabel": "Name",
+      "editNamePlaceholder": "Child name",
+      "editBirthdateLabel": "Birthdate",
+      "editSave": "Save changes",
+      "editError": "Child could not be saved.",
+      "editNameRequired": "Please enter a name.",
+      "editBirthdateInvalid": "Please choose a valid birthdate.",
+      "editBirthdateFuture": "Birthdate cannot be in the future.",
+      "title": "My Children",
+      "activeStatus": "Active",
+      "selectProfile": "Switch Profile",
+      "addChild": "Add Child",
+      "manageAll": "Manage Profiles",
+      "shareAction": "Share",
+      "addFlowTitle": "Add child",
+      "newChildOption": "Create new child",
+      "existingChildOption": "Use invite code",
+      "codePlaceholder": "Enter invite code",
+      "codeRequired": "Please enter a code.",
+      "codeInvalid": "Invite code is invalid or expired.",
+      "shareTitle": "Share {name}",
+      "shareExpires": "Valid until {date}",
+      "shareHint": "Share this code so another guardian can connect.",
+      "shareError": "Could not generate a share code."
+    },
+    "main": {
+      "title": "My Profile",
+      "statusMessage": "On the way to new successes together!",
+      "uploadProfileImage": "Upload Profile Image",
+      "uploadProfileImageDescription": "Click on the profile image to change it."
+    },
+    "settings": {
+      "title": "Settings",
+      "appLanguage": "App Language",
+      "selectLanguage": "Select Language",
+      "privacy": "Privacy",
+      "addChild": "Add Child",
+      "changePassword": "Change Password",
+      "passSubtitle": "Enter and confirm your new password to change your password.",
+      "currentPassword": "Current Password:",
+      "newPassword": "New Password:",
+      "confirmPassword": "Confirm New Password:",
+      "passwordMismatch": "Passwords do not match!",
+      "passwordSuccess": "Password changed successfully!",
+      "saveChanges":"Save Changes",
+      "saving":"Saving...",
+      "notifications": "Notifications",
+      "noNotif":"No new notifications found",
+      "weeklyReminder":"Weekly Module Reminder",
+      "taskReminder":"Task Reminder",
+      "dailyShorts":"Daily Shorts",
+      "contact": "Contact",
+      "faq": "FAQ",
+      "accessibility": "Accessibility",
+      "members": "My Family members",
+      "membersDescription": "Choose an option to manage your group family.",
+      "addMember": "Add Member",
+      "manageMembers": "Manage Members",
+      "removeMembers": "Remove Members",
+      "leaveFamily": "Leave Family",
+      "leaveFamilyTitle": "Leave family?",
+      "leaveFamilyPrompt": "Are you sure you want to leave the family?",
+      "leaveFamilyConfirm": "Leave family",
+      "leaveFamilyBlockedTitle": "You cannot leave the group",
+      "leaveFamilyBlocked": "You cannot leave the group because you are the only leader. Assign another leader to leave.",
+      "leaveFamilyError": "Could not leave family."
+    },
+    "languagebutton": {
+      "close": "Close"
+    }
+  },
+  "modules": {
+    "sourcesTitle": "Sources",
+    "error": "Error loading modules:",
+    "module": "Module",
+    "continue":"Continue",
+    "status": "Status",
+    "Quiz": "Completion Quiz",
+    "Knowledge":"Knowledge Check",
+    "Content":"Learning Content",
+    "Task":"Task Assignment",
+    "welcomeTo":"Welcome to",
+    "theModule":"of the module",
+    "welcomeCheck":"Before you dive deeper into the contents of this module, we would like to give you the opportunity to check your current knowledge of this module. Think of this assessment as your personal starting point: it helps you discover which areas you are already familiar with and which exciting new concepts you’ll be exploring throughout the module.",
+    "goodLuck":"Please take a moment to thoughtfully answer the following questions. This check is designed to highlight your progress and show you exactly where you’ve already built strong expertise. We wish you the best of luck – let’s get started!",
+    "welcomeContent": "In this module, we’re diving deep. We’re going beyond the theory to give you real-world tools that will actually level up your skills.",
+    "glContent": "In the next sections, you'll learn how to work more effectively. Use this space for new perspectives and to level up your professional skills. Good luck and enjoy the process!",
+    "welcomeQuiz": "You have successfully completed all the learning content of this module – a great success! Now is the perfect moment to put your new knowledge to the test. In this final quiz, you can show how confident you already are in dealing with the subject area.",
+    "welcomeTask": "Now it gets exciting! You have mastered the theoretical basics and successfully completed the knowledge check. In this application task, the goal is to put what you have learned directly into practice. We will now look at specific situations in which you can actively apply the subject area.",
+    "welcome": "Welcome! This short quiz will help us assess your current level of knowledge. Please select the answer that best applies to you.",
+    "question": "Question",
+    "of": "of",
+    "nextQuestion": "Next question",
+    "completeQuiz": "Complete quiz",
+    "completeQuiz2": "Quiz completed!",
+    "learningModule": "Continue to lesson",
+    "list": "Learning Modules",
+    "greeting": "Select a module to start learning.",
+    "loading": "Loading modules...",
+    "requiredTitle": "Basic Modules (Mandatory)",
+    "optionalTitle": "Extra Modules (Optional)",
+    "required": "Mandatory",
+    "optional": "Optional",
+    "done": "Completed",
+    "start": "Start",
+    "review": "Review",
+    "open": "Open",
+    "backToList": "Back to Overview",
+    "stepsTitle": "Course Content",
+    "lock_msg": {
+      "wait_7_days": "Time for the transfer exercise! This module will open shortly.",
+      "finish_previous": "Please complete the previous module first.",
+      "complete_basis_first": "Complete the basic path first to unlock additional modules."
+    },
+    "step": "Step",
+    "questionProgress": "Question {current} of {total}",
+    "back": "Back",
+    "next": "Next",
+    "startQuiz": "Start",
+    "quizFinished": "Quiz finished",
+    "quizFinishedMsg": "You have answered all questions.",
+    "backToModule": "Back to Module",
+    "correct": "Correct!",
+    "incorrect": "Incorrect",
+    "summary": "Summary",
+    "yourAnswer": "Your Answer",
+    "correctAnswer": "Correct Answer",
+    "finishModule": "Finish",
+    "pageProgress": "Page {current} of {total}",
+    "contentFinished": "Content finished",
+    "contentFinishedMsg": "You have viewed all content in this step.",
+    "startContent": "Start Content",
+    "check": "Check",
+    "finishTask": "I am commited",
+    "taskInstructions": "Instructions",
+    "locked_countdown": "Available in {days} days",
+    "available_soon": "Available soon",
+    "locked": "Locked",
+    "lock_reason": {
+      "finish_previous": "Complete previous module first.",
+      "wait_7_days": "Available in 7 days.",
+      "basis_first": "Complete basic modules first."
+    }
+  },
+  "notifications": {
+    "weeklySummary": "weekly Summary",
+    "learningTips": "learning Tips",
+    "motivationalMsg": "motivational message",
+    "titleReminders": "Reminders",
+    "dailyReminder": "daily Reminder",
+    "soundEffects": "sound effects",
+    "timeLabel": "time notification"
+  },
+  "account": {
+    "back": "back",
+    "backToProfile": "Back to Profile",
+    "title": "My Account",
+    "passwordTitle": "password",
+    "sendResetLink": "send reset link",
+    "forgotPassword": "forgot Password?",
+    "saveButton": "save",
+    "deleteAccount": "delete account",
+    "exportData": "export Data",
+    "deleteProfile": "Delete profile",
+    "deleteProfileConfirmTitle": "Delete profile?",
+    "deleteProfileConfirmText": "Are you sure you want to delete your account? This action cannot be undone.",
+    "deleteProfileConfirmButton": "Delete profile",
+    "deleteProfileError": "Profile could not be deleted.",
+    "avatarMenuTitle": "Manage profile picture",
+    "avatarMenuChange": "Change profile picture",
+    "avatarMenuRemove": "Remove profile picture",
+    "avatarDeleteError": "Profile picture could not be deleted.",
+    "changePhoto": "Change Photo",
+    "userName": "Username",
+    "fullName": "Full Name",
+    "fullNamePlaceholder": "Your Name",
+    "email": "Email",
+    "role": "Role"
+  },
+  "roles": {
+    "mother": "Mother",
+    "father": "Father",
+    "guardian": "Guardian",
+    "other": "Other caregiver"
+  },
+  "childSettings": {
+    "back": "Back",
+    "title": "Child Profile {name}",
+    "avatarTitle": "Profile Picture",
+    "nameLabel": "Name",
+    "languageTitle": "Language",
+    "languageLabel": "Select Language",
+    "saveButton": "Save",
+    "deleteButton": "delete"
+  },
+  "avatar": {
+    "title": "Select Profile Picture",
+    "suggestions": "Suggestions",
+    "upload": "Upload Own Image",
+    "uploadButton": "Select File",
+    "closeButton": "Close"
+  },
+  "family": {
+    "emailPlaceholder": "Email adress",
+    "namePlaceholder": "Name",
+    "addPersonTitle": "Add Person",
+    "noResults": "no results"
+  },
+  "progress": {
+    "common": {
+      "back": "← Back",
+      "months": "Months",
+      "loading": "Loading data..."
+    },
+    "index": {
+      "later":"Later",
+      "child": "Child: {name}",
+      "mainLanguage": "Main language: {lang}",
+      "title": "Progress",
+      "active": "ACTIVE",
+      "diaryTitle": "Language Diary",
+      "diaryDescription": "Write about language milestones with",
+      "questionnaire": "Questionnaires",
+      "questionnaireDescription": "Assess your child's language level.",
+      "switchChild": "Switch active child",
+      "chartTitle": "Language Development Overview",
+      "selectProfile": "Select profile:",
+      "loadingProfiles": "Loading profiles...",
+      "addProfileFirst": "Please add a child profile first.",
+      "ageMonths": "Age: {age} months",
+      "languageDevelopmentOf": "Language development of {name}",
+      "vocabulary": "Vocabulary",
+      "whichWords": "What words and sentences is your child already saying?",
+      "questionnaireHeadline": "Questionnaires",
+      "questionnairesTitle": "Questionnaires on early childhood language development",
+      "historyTitle": "History and Questionnaire Results",
+      "noHistory": "No questionnaires completed yet.",
+      "testCards": {
+        "subtitleAge": "Age: {min}-{max} months",
+        "subtitleAgeStandard": "Age: {min}-{max} months (Standard: {stdMin}-{stdMax} months)",
+        "subtitleBilingual": "Bilingual Version",
+        "unlockAt": "Unlocks at {age} months.",
+        "unlockIn": "Unlocks in {months} months.",
+        "expired": "The period has expired.",
+        "standardCheck": "Standard Vocabulary Check.",
+        "bilingualCheck": "Bilingual Vocabulary Check.",
+        "completed": "Test successfully completed.",
+        "start": "Start",
+        "alreadyDone": "Already completed",
+        "statusOpen": "Open",
+        "statusLocked": "Locked",
+        "statusExpired": "Expired",
+        "statusDone": "Done",
+        "adminOnly": "Administrators only"
+      },
+      "comboUnlock": {
+        "question": "Does your child already speak word combinations or sentences?",
+        "hintLock": "\"Yes\" unlocks the input for word combinations.",
+        "yes": "Yes",
+        "notYet": "Not yet (will be shown again in 7 days)",
+        "titleUnlocked": "Enter new words and word combinations",
+        "descUnlocked": "Please regularly enter new words and sentences to keep track of your child's language development.",
+        "go": "Go"
+      }
+    },
+    "history": {
+      "title": "Test Result",
+      "conductedBy": "Conducted by:",
+      "viewDetails": "View details",
+      "evaluation": "Evaluation",
+      "evaluationLabel": "Evaluation:",
+      "risk": "Below age expectations",
+      "unobtrusive": "Within Norm",
+      "childAge": "Child's Age: {age} months",
+      "vocabulary": "Vocabulary",
+      "achieved": "Achieved:",
+      "words": "Words",
+      "comparisonValues": "Reference values for {age} months:",
+      "norm": {
+        "above": "Above norm range",
+        "upper": "Upper norm range",
+        "middle": "Middle norm range",
+        "lower": "Lower norm range",
+        "below": "Below norm range",
+        "from": "from {val}"
+      },
+      "grammarDevelopment": "Grammar Development",
+      "comparisonIntro": "Comparison with other children aged {age} months:",
+      "peerComparison": "of children also answer \"{answer}\" here.",
+      "rareWarning": "⚠ This is rather rare at this age. Please observe.",
+      "commonInfo": "This is still quite common at this age.",
+      "ageAppropriate": "✓ Age-appropriate development.",
+      "totalScore": "Total Score:",
+      "normTotal": "Norm (Total): {score} or higher",
+      "grammar": "Grammar:",
+      "normGrammar": "Norm (Grammar): {score} or higher",
+      "resultInfo": {
+        "risk": "The result is below the norm values for this age.",
+        "riskRec": "Recommendation: This is a screening result. We recommend discussing the result with your pediatrician or speech therapist.",
+        "lowerNorm": "The result is in the lower norm range. Language development is still within limits but should be monitored.",
+        "ok": "The result is within the norm range. Linguistic development corresponds to the age."
+      },
+      "noWordsSelected": "No words selected.",
+      "noCombos": "No custom sentences entered."
+    },
+    "lists": {
+      "vocabularyOf": "Vocabulary of {name}",
+      "placeholder": {
+        "word": "Add new word...",
+        "combo": "Add new sentence...",
+        "locked": "Locked"
+      },
+      "add": "Add",
+      "updating": "Updating...",
+      "noWords": "No words yet.",
+      "lockedTitle": "This feature is still locked.",
+      "lockedDesc": "It will become available as soon as your child speaks their first word combinations.",
+      "noCombos": "No sentences yet.",
+      "feedback": {
+        "exists": "Already exists",
+        "saved": "✓ Saved"
+      }
+    },
+    "tabs": {
+      "wordList": "Word List",
+      "sentencesCombos": "Sentences & Combos"
+    },
+    "modals": {
+      "delete": {
+        "title": "Remove \"{item}\"?",
+        "desc": "Do you really want to delete this entry?",
+        "cancel": "Cancel",
+        "confirm": "Delete"
+      },
+      "unlock": {
+        "title": "Word combination detected",
+        "desc": "You have entered multiple words. Does your child already speak word combinations or sentences?",
+        "notYet": "Not yet",
+        "yes": "Yes"
+      }
+    },
+    "chart": {
+      "modes": {
+        "words": "Words",
+        "combos": "Sentences",
+        "combosLong": "Word Combinations",
+        "mlu": "MLU",
+        "mluLong": "MLU (Last 10)",
+        "labelWords": "Word Count",
+        "labelCombos": "Sentence Count",
+        "labelMlu": "Mean Length of Utterance (last 10)"
+      },
+      "stats": {
+        "wordsLastWeek": "Last week: {count} new words!",
+        "combosLastWeek": "Last week: {count} new sentences!"
+      },
+      "info": {
+        "notEnoughData": "Not enough data available",
+        "mluDesc": "For the Mean Length of Utterance (MLU), at least 10 sentences or word combinations are required.",
+        "current": "Current: {current} / 10",
+        "noData": "No data available yet",
+        "noDataDesc": "Perform language tests or add words/word combinations under \"Vocabulary\"."
+      }
+    },
+    "diary": {
+      "title": "Language Diary",
+      "subtitle": "Capture special moments",
+      "thisWeek": "This Week",
+      "editMode": "Edit Mode",
+      "placeholder": "Capture special moments. Write about milestones, funny sayings, or upload photos.",
+      "removePhoto": "Remove Photo",
+      "addPhoto": "Add Photo",
+      "save": "Save",
+      "saving": "Saving...",
+      "saveChanges": "Save Changes",
+      "saved": "Saved",
+      "savedChanges": "Changes Saved",
+      "cancel": "Cancel",
+      "history": "History",
+      "searchPlaceholder": "Search...",
+      "datePlaceholder": "Select date",
+      "monthPlaceholder": "Month",
+      "yearPlaceholder": "Year",
+      "loading": "Loading entries...",
+      "empty": "No entries yet.",
+      "createdBy": "Created by {name}",
+      "defaultAuthor": "Unknown",
+      "editEntry": "Edit Entry",
+      "deleteTitle": "Delete Entry?",
+      "deleteDesc": "Do you really want to permanently delete this entry? This cannot be undone.",
+      "deleteCancel": "Cancel",
+      "deleteConfirm": "Yes, delete",
+      "months": {
+        "jan": "Jan",
+        "feb": "Feb",
+        "mar": "Mar",
+        "apr": "Apr",
+        "may": "May",
+        "jun": "Jun",
+        "jul": "Jul",
+        "aug": "Aug",
+        "sep": "Sep",
+        "oct": "Oct",
+        "nov": "Nov",
+        "dec": "Dec"
+      },
+    "alerts": {
+        "editOwnOnly": "You can only edit your own entries.",
+        "noPermission": "Error: No permission.",
+        "deleteError": "Error deleting entry.",
+        "selectChild": "Please select a child first.",
+        "saveError": "Error saving entry."
+      }
+    }
+  },
+  "test": {
+    "prevPage": "Previous Page",
+    "back": "Back",
+    "step": "Step {current} of {total}",
+    "wordInstruction": "Please check all the words you have heard your child say more than once.",
+    "manualWordsLabel": "Additional Words (optional):",
+    "manualWordsPlaceholder": "e.g. Digger, Grandma...",
+    "grammarQuestionsTitle": "Grammar Questions",
+    "yes": "Yes",
+    "no": "No",
+    "combosLabel": "Word Combinations / Sentences:",
+    "combosPlaceholder": "e.g. Mommy there...",
+    "almostDone": "Almost done!",
+    "allAnswered": "You have answered all questions.",
+    "clickFinish": "Click \"Finish\" to see the result.",
+    "completed": "Test Completed",
+    "resultOk": "Result: No Concerns",
+    "resultConcern": "Result: At Risk",
+    "totalValue": "Total Score:",
+    "normTotal": "Norm (Total):",
+    "orHigher": "{val} or higher",
+    "grammarValue": "Grammar Score:",
+    "normGrammar": "Norm (Grammar):",
+    "next": "Next",
+    "saving": "Saving...",
+    "finish": "Finish",
+    "backToOverview": "Back to Overview"
+  },
+  "familyOnboarding": {
+    "title": "Setup your Family",
+    "intro": "Create a new family space or join an existing one.",
+    "create": {
+      "title": "Create New Family",
+      "desc": "Start a new family group where you can add children and invite others.",
+      "label": "Family Name",
+      "placeholder": "e.g. The Smiths",
+      "submit": "Create Family"
+    },
+    "join": {
+      "title": "Join Existing Family",
+      "desc": "Enter the invite code shared with you to join a family.",
+      "label": "Invite Code",
+      "placeholder": "Enter code here",
+      "submit": "Join Family"
+    },
+    "error": {
+      "create": "Failed to create family.",
+      "join": "Failed to join family. Please check the code."
+    }
+  },
+  "common": {
+    "loading": "Loading...",
+    "cancel": "Cancel",
+    "saveChanges": "Save Changes"
+  },
+  "global": {
+    "cancel": "Cancel",
+    "delete": "Delete"
+  },
+  "challenges": {
+    "status": {
+      "completed": "Completed",
+      "available": "Available",
+      "in-progress": "In Progress",
+      "current": "Current Week",
+      "locked": "Locked"
+    },
+    "locked": {
+      "title": "Journey Locked",
+      "description": "Please complete all required modules to unlock challenges.",
+      "button": "Go to Learning",
+      "modules": "Learning Modules"
+    },
+    "weeklyProgress": "Weekly Progress",
+    "weeklyProgressSubtitle": "Your activity this week",
+    "days": {
+      "mon": "Mon",
+      "tue": "Tue",
+      "wed": "Wed",
+      "thu": "Thu",
+      "fri": "Fri",
+      "sat": "Sat",
+      "sun": "Sun"
+    },
+    "yourLibrary": "Your Challenges",
+    "loading": "Loading challenges...",
+    "favoritesOnly": "Favorites Only",
+    "filterFavorites": "Filter Favorites",
+    "readyToExplore": "Ready to Explore",
+    "completed": "Completed",
+    "comingUpNext": "Coming Up Next",
+    "unlocksSoon": "Unlocks soon",
+    "noModulesFound": "No modules found in your journey yet.",
+    "noChallengeThisWeek": "No challenge available for this week.",
+    "noResultsForFilter": "No challenges match the current filter.",
+    "filters": {
+      "available": "Available",
+      "completed": "Completed",
+      "favorites": "Favorites",
+      "all": "All"
+    },
+    "pastChallengesTitle": "Past Challenges"
+  }
+}

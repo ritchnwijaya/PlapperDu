@@ -1,0 +1,66 @@
+:root {
+  /* --- PALETTE --- */
+  --bg-primary: #ffffff;
+  --bg-color:#F5F7FA;
+  // --bg-primary: #F1F5FE; #ffaf9a
+  --bg-primary-blue: #F1F5FE;
+  --brand-blue: #5a87e9;
+  --brand-blue-hover: #4a78db;
+  --primary-blue: #4B72CF;  
+  --primary-dark: #3F60AF;
+  --brand-blue-dark: #3F60AF;
+  --brand-blue-disabled: #b9ccf6;
+  --brand-coral: #ee7a58;
+  --btn-coral: #ffbaa8;
+  --text-main: #333;
+  --text-grey-dark:#555;
+  --text-grey: #64748B;
+  --gray-disabled: #e0e0e0;
+  --white: #ffffff;
+  
+  /* --- SHAPES --- */
+  --radius-card-half: 12px;
+  --radius-card: 24px;
+  --radius-btn: 50px;
+  
+  /* --- SHADOWS --- */
+  --shadow-soft: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Reset basics */
+* {
+  box-sizing: border-box;
+}
+
+.back-icon { width: 1.5rem; height: 1.5rem; }
+
+.back-link {
+  background: none;
+  padding: 0;
+  border: none;
+  font-size: 1rem;
+  font-weight: 700;
+  text-decoration:none ;
+  color: var(--text-grey); 
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: transform 0.2s;
+
+  .arrow {
+    font-size: 1.2rem;
+  }
+
+  &:hover {
+    transform: translateX(-5px);
+    color: var(--primary-blue);
+  }
+}

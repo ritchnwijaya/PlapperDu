@@ -1,0 +1,72 @@
+[
+{
+    "model": "notifications.notificationshort",
+    "pk": 1,
+    "fields": {
+        "title_de": "Sprach-Tipp: Erzähle deinen Tag! 🗣️",
+        "title_en": "Language Tip: Narrate your day! 🗣️",
+        "message_de": "Du förderst die Sprachentwicklung deines Kindes am besten, indem du einfach laut aussprichst, was du gerade tust. Sag zum Beispiel: \"Jetzt ziehen wir die gelben Socken an!\" So lernt dein Kind Wörter im richtigen Zusammenhang.",
+        "message_en": "You best support your child's language development by simply saying out loud what you are doing. For example, say: \"Now we're putting on the yellow socks!\" This way, your child learns words in the right context."
+    }
+},
+{
+    "model": "notifications.notificationshort",
+    "pk": 2,
+    "fields": {
+        "title_de": "Gut zu wissen! 💡 Blickkontakt",
+        "title_en": "Good to know! 💡 Eye Contact",
+        "message_de": "Gehe auf Augenhöhe, wenn du mit deinem Kind sprichst. Das hilft ihm, deine Mundbewegungen zu sehen und Wörter besser zu formen.",
+        "message_en": "Get down to eye level when talking to your child. This helps them see your mouth movements and form words better."
+    }
+},
+{
+    "model": "notifications.notificationshort",
+    "pk": 3,
+    "fields": {
+        "title_de": "Weihnachts-Wörter 🎄",
+        "title_en": "Christmas Words 🎄",
+        "message_de": "Der Weihnachtsbaum ist ein Sprach-Paradies! Lass dein Kind beim Schmücken helfen und benenne jeden Gegenstand: \"Schau, eine rote Kugel!\" oder \"Der Stern ist gold.\" Das Greifen und Benennen verankert die Wörter tiefer im Gehirn.",
+        "message_en": "The Christmas tree is a language paradise! Let your child help decorate and name every object: \"Look, a red ball!\" or \"The star is gold.\" Touching and naming simultaneously anchors words deeper in the brain."
+    }
+},
+{
+    "model": "notifications.notificationshort",
+    "pk": 4,
+    "fields": {
+        "title_de": "Plansch-Zeit ist Sprech-Zeit ub 🛁",
+        "title_en": "Splash time is talk time 🛁",
+        "message_de": "Nutze das Baden, um Körperteile zu lernen. Sag beim Waschen: \"Jetzt waschen wir den kleinen Fuß\" oder \"Wo ist der Bauch?\". Wasser entspannt dein Kind und macht es aufnahmefähiger für neue Wörter.",
+        "message_en": "Use bath time to learn body parts. While washing, say: \"Now we wash the little foot\" or \"Where is the tummy?\". Water relaxes your child and makes them more receptive to new words."
+    }
+},
+{
+    "model": "notifications.notificationshort",
+    "pk": 5,
+    "fields": {
+        "title_de": "Wau-Wau ist okay! 🐶",
+        "title_en": "Woof-Woof is okay! 🐶",
+        "message_de": "Sagt dein Kind \"Wau-Wau\" statt \"Hund\"? Das ist super! Tierlaute sind einfacher auszusprechen und ein wichtiger erster Schritt. Mach mit und antworte: \"Ja, der Hund macht Wau-Wau!\"",
+        "message_en": "Does your child say \"Woof-Woof\" instead of \"Dog\"? That's great! Animal sounds are easier to pronounce and an important first step. Join in and reply: \"Yes, the dog goes woof-woof!\""
+    }
+},
+{
+    "model": "notifications.notificationshort",
+    "pk": 6,
+    "fields": {
+        "title_de": "Grimassen schneiden 😜",
+        "title_en": "Making faces 😜",
+        "message_de": "Schaut zusammen in den Spiegel und macht lustige Gesichter. Zunge rausstrecken oder Lippen spitzen trainiert die Mundmuskulatur – und genau die braucht dein Kind für eine deutliche Aussprache.",
+        "message_en": "Look in the mirror together and make funny faces. Sticking out your tongue or pursing your lips trains the mouth muscles – exactly what your child needs for clear pronunciation."
+    }
+},
+{
+    "model": "notifications.notificationshort",
+    "pk": 7,
+    "fields": {
+        "title_de": "Die 5-Sekunden-Regel ⏳",
+        "title_en": "The 5-Second Rule ⏳",
+        "message_de": "Wenn du dein Kind etwas fragst, zähle im Kopf langsam bis 5, bevor du selbst antwortest. Kinder brauchen diese \"Verarbeitungszeit\", um ihre Gedanken zu ordnen und Worte zu finden. Geduld zahlt sich aus!",
+        "message_en": "When you ask your child something, count slowly to 5 in your head before answering yourself. Children need this \"processing time\" to organize their thoughts and find words. Patience pays off!"
+    }
+}
+]

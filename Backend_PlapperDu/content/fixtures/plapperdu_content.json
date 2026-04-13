@@ -1,0 +1,1469 @@
+[
+{
+    "model": "content.learningmodule",
+    "pk": 12,
+    "fields": {
+        "thumbnail": "",
+        "created_by": null,
+        "title_de": "Wie Sprache entsteht",
+        "title_en": "How Languages Evolves",
+        "description_de": "In diesem Abschnitt erfährst Du, dass die Sprachentwicklung Deines Kindes schon vor der Geburt beginnt, was es in den ersten Lebensjahren alles dazulernt und wie wichtig es ist, dass Du Dein Kind auf diesem Weg unterstützt und viel mit Deinem Kind sprichst.",
+        "description_en": "In this section, you will learn that your child's language development begins before birth, what they learn in their first years of life, and how important it is to support your child on this journey and talk to them a lot.",
+        "is_required": true,
+        "order": 1
+    }
+},
+{
+    "model": "content.learningmodule",
+    "pk": 13,
+    "fields": {
+        "thumbnail": "",
+        "created_by": null,
+        "title_de": "Wie Du Dein Kind in seiner Sprachentwicklung fördern kannst",
+        "title_en": "How you can support your child's language development",
+        "description_de": "Hier erfährst du wie Du die Sprachentwicklung deines Kindes praktisch unterstützen kannst.",
+        "description_en": "Here you can find out how you can support your child's language development in practical ways.",
+        "is_required": true,
+        "order": 3
+    }
+},
+{
+    "model": "content.learningmodule",
+    "pk": 15,
+    "fields": {
+        "thumbnail": "",
+        "created_by": null,
+        "title_de": "Welche Meilensteine gibt es in der Sprachentwicklung",
+        "title_en": "What are the milestones in language development?",
+        "description_de": "Hier erfährst du wie die Sprachentwicklung konkret abläuft. Wann beginnen Kinder zu sprechen, wann lernen sie welche Sprachlaute. Bis wann ist Lispeln normal.",
+        "description_en": "Here you can find out how language development actually works. When do children start to speak, when do they learn which sounds, and how long is it normal to lisp?",
+        "is_required": true,
+        "order": 2
+    }
+},
+{
+    "model": "content.modulestep",
+    "pk": 43,
+    "fields": {
+        "module": 12,
+        "step_type": "KNOWLEDGE",
+        "order": 1,
+        "step_title_de": "Dein Startpunkt beim Thema wie Sprache entsteht",
+        "step_title_en": "Your starting point on how language evolves",
+        "sources": ""
+    }
+},
+{
+    "model": "content.modulestep",
+    "pk": 44,
+    "fields": {
+        "module": 12,
+        "step_type": "CONTENT",
+        "order": 2,
+        "step_title_de": "Wie entsteht Sprache",
+        "step_title_en": "How language evolves",
+        "sources": ""
+    }
+},
+{
+    "model": "content.modulestep",
+    "pk": 45,
+    "fields": {
+        "module": 12,
+        "step_type": "TASK",
+        "order": 3,
+        "step_title_de": "Dein Weg zum aktiven Sprachvorbild",
+        "step_title_en": "Your Role as a Language Model",
+        "sources": ""
+    }
+},
+{
+    "model": "content.modulestep",
+    "pk": 46,
+    "fields": {
+        "module": 12,
+        "step_type": "QUIZ",
+        "order": 4,
+        "step_title_de": "Ein kurzer Rückblick auf die Entstehung der Sprache",
+        "step_title_en": "A brief review of the origins of language",
+        "sources": ""
+    }
+},
+{
+    "model": "content.modulestep",
+    "pk": 51,
+    "fields": {
+        "module": 15,
+        "step_type": "KNOWLEDGE",
+        "order": 1,
+        "step_title_de": "Dein Startpunkt zum Thema Sprachentwicklung",
+        "step_title_en": "Your starting point for language development",
+        "sources": ""
+    }
+},
+{
+    "model": "content.modulestep",
+    "pk": 52,
+    "fields": {
+        "module": 15,
+        "step_type": "CONTENT",
+        "order": 2,
+        "step_title_de": "Welche Meilensteine der Sprachentwicklung gibt es?",
+        "step_title_en": "What are the milestones of language development?",
+        "sources": ""
+    }
+},
+{
+    "model": "content.modulestep",
+    "pk": 53,
+    "fields": {
+        "module": 15,
+        "step_type": "TASK",
+        "order": 3,
+        "step_title_de": "Deine Mission als Sprachvorbild",
+        "step_title_en": "Your Role as a Language Model",
+        "sources": ""
+    }
+},
+{
+    "model": "content.modulestep",
+    "pk": 54,
+    "fields": {
+        "module": 15,
+        "step_type": "QUIZ",
+        "order": 4,
+        "step_title_de": "Ein kurzer Rückblick auf die Meilensteine der Sprachentwicklung",
+        "step_title_en": "A brief review of the milestones in language development",
+        "sources": ""
+    }
+},
+{
+    "model": "content.modulestep",
+    "pk": 55,
+    "fields": {
+        "module": 13,
+        "step_type": "KNOWLEDGE",
+        "order": 1,
+        "step_title_de": "Dein Startpunkt zum Thema Förderung der Sprachentwicklung",
+        "step_title_en": "Your starting point for promoting language development",
+        "sources": ""
+    }
+},
+{
+    "model": "content.modulestep",
+    "pk": 57,
+    "fields": {
+        "module": 13,
+        "step_type": "TASK",
+        "order": 12,
+        "step_title_de": "Deine Mission als Sprachvorbild",
+        "step_title_en": "Your mission as a language role model",
+        "sources": ""
+    }
+},
+{
+    "model": "content.modulestep",
+    "pk": 58,
+    "fields": {
+        "module": 13,
+        "step_type": "QUIZ",
+        "order": 13,
+        "step_title_de": "Ein kurzer Rückblick auf die Förderung für die Sprachentwicklung",
+        "step_title_en": "A brief review of language development support",
+        "sources": ""
+    }
+},
+{
+    "model": "content.modulestep",
+    "pk": 59,
+    "fields": {
+        "module": 13,
+        "step_type": "CONTENT",
+        "order": 3,
+        "step_title_de": "Sprache wächst im Miteinander",
+        "step_title_en": "Language grows through interaction",
+        "sources": "•\tHart, B., & Risley, T. R. (1995). Meaningful Differences in the Everyday Experience of Young American Children.\r\n•\tTomasello, M. (2003). Constructing a Language: A Usage-Based Theory of Language Acquisition.\r\n•\tSnow, C. E. (1999). Social perspectives on the emergence of language.\r\n•\tBates, E. & Dick, F. (2002). Language, gesture, and the developing brain."
+    }
+},
+{
+    "model": "content.modulestep",
+    "pk": 60,
+    "fields": {
+        "module": 13,
+        "step_type": "CONTENT",
+        "order": 4,
+        "step_title_de": "Handeln und Sprechen – erzähle, was du tust",
+        "step_title_en": "Acting and speaking – tell others what you are doing",
+        "sources": "•\tWeitzman, E., & Greenberg, J. (2002). Learning Language and Loving It. Hanen Centre.\r\n•\tClark, E. V. (2009). First Language Acquisition. Cambridge University Press."
+    }
+},
+{
+    "model": "content.modulestep",
+    "pk": 61,
+    "fields": {
+        "module": 13,
+        "step_type": "CONTENT",
+        "order": 5,
+        "step_title_de": "Richtig wiederholen, nicht korrigieren",
+        "step_title_en": "Repeat correctly, don't correct",
+        "sources": "•\tCameron-Faulkner, T., Lieven, E., & Tomasello, M. (2003). A construction based analysis of child directed speech. Cognitive Science.\r\n•\tSaxton, M. (2005). ‘Recast’ in child language research: A critical review. First Language, 25(3)."
+    }
+},
+{
+    "model": "content.modulestep",
+    "pk": 62,
+    "fields": {
+        "module": 13,
+        "step_type": "CONTENT",
+        "order": 6,
+        "step_title_de": "Gespräche auf Augenhöhe",
+        "step_title_en": "Discussions on equal terms",
+        "sources": "•\tCenter on the Developing Child, Harvard University (2016). Serve and Return Interaction Shapes Brain Architecture.\r\n•\tTamis-LeMonda, C. S., Bornstein, M. H., & Baumwell, L. (2001). Maternal responsiveness and children’s achievement of language milestones. Child Development."
+    }
+},
+{
+    "model": "content.modulestep",
+    "pk": 63,
+    "fields": {
+        "module": 13,
+        "step_type": "CONTENT",
+        "order": 7,
+        "step_title_de": "Viel reden hilft viel – aber bewusst",
+        "step_title_en": "Talking a lot helps a lot—but consciously",
+        "sources": "•\tGilkerson, J., et al. (2018). Mapping the early language environment using all-day recordings. American Journal of Speech-Language Pathology.\r\n•\tHart, B., & Risley, T. R. (1995). Meaningful Differences in the Everyday Experience of Young American Children."
+    }
+},
+{
+    "model": "content.modulestep",
+    "pk": 64,
+    "fields": {
+        "module": 13,
+        "step_type": "CONTENT",
+        "order": 8,
+        "step_title_de": "Du bist Sprachvorbild",
+        "step_title_en": "You are a linguistic role model.",
+        "sources": "•\tVygotskij, L. S. (1978). Mind in Society. Harvard University Press.\r\n•\tFernald, A., & Mazzie, C. (1991). Prosody and focus in speech to infants and adults. Developmental Psychology."
+    }
+},
+{
+    "model": "content.modulestep",
+    "pk": 65,
+    "fields": {
+        "module": 13,
+        "step_type": "CONTENT",
+        "order": 9,
+        "step_title_de": "Druck rausnehmen - Sprache fördern, nicht fordern",
+        "step_title_en": "Take the pressure off—encourage language, don't demand it",
+        "sources": "•\tHoff, E. (2006). How social contexts support and shape language development. Developmental Review, 26(1)."
+    }
+},
+{
+    "model": "content.modulestep",
+    "pk": 66,
+    "fields": {
+        "module": 13,
+        "step_type": "CONTENT",
+        "order": 11,
+        "step_title_de": "Bücher, Lieder, Spiele",
+        "step_title_en": "Books, songs, games",
+        "sources": "•\tMol, S. E., Bus, A. G., & de Jong, M. T. (2009). Interactive book reading in early education. Review of Educational Research.\r\n•\tWhitehurst, G. J. et al. (1988). Accelerating language development through picture book reading. Developmental Psychology."
+    }
+},
+{
+    "model": "content.modulestep",
+    "pk": 67,
+    "fields": {
+        "module": 13,
+        "step_type": "CONTENT",
+        "order": 10,
+        "step_title_de": "Beispiele zu sprachförderndes/ sprachhemmendes Verhalten",
+        "step_title_en": "Examples for Language promoting and inhibiting Behavior",
+        "sources": ""
+    }
+},
+{
+    "model": "content.contentblock",
+    "pk": 54,
+    "fields": {
+        "step": 61,
+        "order": 1,
+        "block_type": "text",
+        "text_de": "Kinder lernen durch gute Sprachvorbilder – nicht durch Belehrung. Wenn Du die Worte Deines Kindes richtig und etwas komplexer wiederholst („Auto putt!“ → „Ja, das Auto ist kaputt.“), lernt es ganz natürlich. Diese Technik wird in der Forschung als „corrective feedback“ bezeichnet und gilt als besonders effektiv. So fühlt sich das Kind verstanden und hört das Gesagte richtig.",
+        "text_en": "Children learn through good language role models—not through instruction. If you repeat your child's words correctly and in a slightly more complex way (“Car putt!” → “Yes, the car is broken.”), they will learn naturally. This technique is referred to in research as “corrective feedback” and is considered particularly effective. It makes the child feel understood and hear what is being said correctly.",
+        "extra_info_de": "",
+        "extra_info_en": "",
+        "file": ""
+    }
+},
+{
+    "model": "content.contentblock",
+    "pk": 55,
+    "fields": {
+        "step": 62,
+        "order": 1,
+        "block_type": "text",
+        "text_de": "Sprachentwicklung entsteht im Austausch – wie beim Tischtennis. Wenn Eltern aufmerksam auf die Worte und Signale ihres Kindes reagieren, lernt das Kind: „Meine Worte wirken.“ Solche Gespräche fördern nicht nur Sprache, sondern auch Beziehung und Vertrauen. So lernt das Kind, aufmerksam und selbstbewusst zu kommunizieren.",
+        "text_en": "Language development occurs through interaction—just like in table tennis. When parents respond attentively to their child's words and signals, the child learns that “my words have an effect.” Such conversations not only promote language development, but also strengthen relationships and build trust. This teaches the child to communicate attentively and confidently.",
+        "extra_info_de": "",
+        "extra_info_en": "",
+        "file": ""
+    }
+},
+{
+    "model": "content.contentblock",
+    "pk": 56,
+    "fields": {
+        "step": 63,
+        "order": 1,
+        "block_type": "text",
+        "text_de": "Wie viel und wie gut mit einem Kind gesprochen wird, beeinflusst seine Sprachentwicklung stark. Kinder, die oft mit liebevoller, klarer, kindgerechter Sprache angesprochen werden, haben meist einen größeren Wortschatz und ein besseres Sprachverständnis. Wichtig ist nicht Dauerreden, sondern echtes Interesse und Zuwendung. Nutze die Wege im Allttag – beim Spazieren, Autofahren oder Einkaufen – um über Dinge zu sprechen, die ihr seht.",
+        "text_en": "How much and how well you talk to a child has a strong influence on their language development. Children who are often spoken to in a loving, clear, child-friendly manner usually have a larger vocabulary and a better understanding of language. It is not important to talk constantly, but rather to show genuine interest and affection. Use everyday situations—such as going for a walk, driving in the car, or shopping—to talk about things you see.",
+        "extra_info_de": "",
+        "extra_info_en": "",
+        "file": ""
+    }
+},
+{
+    "model": "content.contentblock",
+    "pk": 57,
+    "fields": {
+        "step": 64,
+        "order": 1,
+        "block_type": "text",
+        "text_de": "Kinder ahmen Sprache nach. Sprich also in klaren und ganzen Sätzen. Zu viele Verniedlichungen oder Babysprache erschweren das Lernen. Eine warme, deutliche Stimme mit leicht erhöhter Tonlage hilft Kindern, Sprache zu verstehen – solange sie natürlich bleibt.",
+        "text_en": "Children imitate language. So speak in clear, complete sentences. Too much baby talk or simplistic language makes learning more difficult. A warm, clear voice with a slightly higher pitch helps children understand language—as long as it remains natural.",
+        "extra_info_de": "",
+        "extra_info_en": "",
+        "file": ""
+    }
+},
+{
+    "model": "content.contentblock",
+    "pk": 58,
+    "fields": {
+        "step": 65,
+        "order": 1,
+        "block_type": "text",
+        "text_de": "Jedes Kind lernt Sprache in seinem eigenen Tempo. Zu viel Druck oder ständiges Korrigieren wirkt entmutigend. Geduld, Lob und Freude am Sprechen machen dagegen Lust auf Sprache. Freu dich über das, was schon klappt, statt Fehler zu betonen.",
+        "text_en": "Every child learns language at their own pace. Too much pressure or constant correction can be discouraging. Patience, praise, and enjoyment of speaking, on the other hand, make language fun. Focus on what they are already doing well instead of emphasizing mistakes.",
+        "extra_info_de": "",
+        "extra_info_en": "",
+        "file": ""
+    }
+},
+{
+    "model": "content.contentblock",
+    "pk": 59,
+    "fields": {
+        "step": 66,
+        "order": 1,
+        "block_type": "text",
+        "text_de": "Vorlesen, Singen und gemeinsame Spiele schaffen Wiederholungen, emotionale Nähe und sprachlichen Input in strukturierter Form. Regelmäßige Bücher-Rituale fördern Wortschatz, Satzverständnis und erzählerische Fähigkeiten. Besonders gemeinsames Betrachten von Bilderbüchern stärkt die Kommunikation und wirkt sich messbar auf die Sprachleistung aus.",
+        "text_en": "Reading aloud, singing, and playing games together create repetition, emotional closeness, and linguistic input in a structured form. Regular book rituals promote vocabulary, sentence comprehension, and narrative skills. Looking at picture books together in particular strengthens communication and has a measurable effect on language performance.",
+        "extra_info_de": "",
+        "extra_info_en": "",
+        "file": ""
+    }
+},
+{
+    "model": "content.contentblock",
+    "pk": 60,
+    "fields": {
+        "step": 44,
+        "order": 1,
+        "block_type": "milestone",
+        "text_de": "Sprache beginnt schon im Mutterleib/vor der Geburt",
+        "text_en": "Language begins in the womb/before birth",
+        "extra_info_de": "Ab Mitte der Schwangerschaft können Babys hören (z.B. den Herzschlag der Mutter und Geräusche), sie unterscheiden die Stimme der, Mutter von anderen Personen und merken sich den Rhythmus der Sprache. Mit Bewegungen von Lippen und Zunge trainieren sie ihre Sprechwerkzeuge.",
+        "extra_info_en": "From the middle of pregnancy, babies can hear (e.g., their mother's heartbeat and other sounds), distinguish their mother's voice from other people's voices, and remember the rhythm of speech. They train their speech organs by moving their lips and tongue.",
+        "file": ""
+    }
+},
+{
+    "model": "content.contentblock",
+    "pk": 61,
+    "fields": {
+        "step": 44,
+        "order": 2,
+        "block_type": "milestone",
+        "text_de": "Sprache von Anfang an",
+        "text_en": "Language from the very beginning",
+        "extra_info_de": "Der erste Schrei nach der Geburt ist die erste Form der Kontaktaufnahme zur Umwelt. Durch Schreien drückt das Baby seine Bedürfnisse wie z.B. Hunger, Schmerz oder Nähe aus. Eltern lernen schnell, die verschiedenen Schreie zu unterscheiden und darauf entsprechend zu reagieren. Das Baby entwickelt so Vertrauen.",
+        "extra_info_en": "The first cry after birth is the first form of contact with the environment. By crying, the baby expresses its needs, such as hunger, pain, or closeness. Parents quickly learn to distinguish between different cries and respond accordingly. This helps the baby develop trust.",
+        "file": ""
+    }
+},
+{
+    "model": "content.contentblock",
+    "pk": 62,
+    "fields": {
+        "step": 44,
+        "order": 3,
+        "block_type": "milestone",
+        "text_de": "Von „dada“ zu „Mama“",
+        "text_en": "From “dada” to “mama”",
+        "extra_info_de": "Ab ca. dem dritten Lebensmonat beginnt das Baby zu lallen (1. Lallphase). Es trainiert damit seine Sprechmuskeln, übt Atmung und Stimme koordiniert einzusetzen. Ab dem halben Jahr wird das Lallen bewusster (2. Lallphase) – mehr Laute werden benutzt und zu Silbenketten kombiniert. Vertraute Silben wie „mamamamam“, „papapapa“, „dada“ tauchen auf.",
+        "extra_info_en": "From around the third month of life, babies begin to babble (first babbling phase). This helps them train their speech muscles and practice coordinating their breathing and voice. From six months onwards, babbling becomes more conscious (2nd babbling phase) – more sounds are used and combined into chains of syllables. Familiar syllables such as “mamamamam,” “papapapa,” and “dada” appear.",
+        "file": ""
+    }
+},
+{
+    "model": "content.contentblock",
+    "pk": 63,
+    "fields": {
+        "step": 44,
+        "order": 4,
+        "block_type": "milestone",
+        "text_de": "Verstehen lernen durch Wiederholung",
+        "text_en": "Learning to understand through repetition",
+        "extra_info_de": "Ab etwa neun Monaten verstehen Babys bekannte Wörter, wie den eigenen Namen. Sie verbinden Klänge, Mimik und Gestik mit Handlungen. Macht man beispielsweise eine fragende Geste, ein fragendes Gesicht und fragt  „Wo ist der Ball?“ oder „Wo ist Papa?, können sie schon darauf zeigen. Wichtige Voraussetzung dafür, dass sich Sprachverständnis entwickelt, sind gemeinsames Spielen, direktes Sprechen mit und Blickkontakt zu dem Kind.",
+        "extra_info_en": "From around nine months of age, babies understand familiar words, such as their own name. They associate sounds, facial expressions, and gestures with actions. For example, if you make a questioning gesture, a questioning face, and ask, “Where is the ball?” or “Where is Daddy?”, they can already point to it. Important prerequisites for the development of language comprehension are playing together, speaking directly to the child, and making eye contact.",
+        "file": ""
+    }
+},
+{
+    "model": "content.contentblock",
+    "pk": 64,
+    "fields": {
+        "step": 44,
+        "order": 5,
+        "block_type": "milestone",
+        "text_de": "Das erste Wort- ein unvergesslicher Moment",
+        "text_en": "The first word—an unforgettable moment",
+        "extra_info_de": "Dein Kind sagt zum ersten Mal ein verständliches Wort, sagt „Mama“, „Papa“, „Oma“, „Ball“, „Auto“ oder „wauwau“! Mit 18 Monaten können Kleinkinder etwa 10-15 Wörter und Lautmalereinen, wie miau, wau-wau sprechen.",
+        "extra_info_en": "Your child says an understandable word for the first time, saying “mama,” “papa,” “grandma,” “ball,” “car,” or “woof woof”! At 18 months, toddlers can say about 10-15 words and onomatopoeic sounds, such as meow and woof woof.",
+        "file": ""
+    }
+},
+{
+    "model": "content.contentblock",
+    "pk": 65,
+    "fields": {
+        "step": 44,
+        "order": 6,
+        "block_type": "text",
+        "text_de": "Mit den so genannten Einwort-Sätzen kann ein Kind je nach Situation und Betonung ganz verschiedene Dinge meinen. Mit dem Ausruf „Papa!“ kann „Papa ist wieder da!“, „Papa, komm her!“  oder „Wo ist Papa?“ gemeint sein. Deine Freude darüber und Deine Antwort darauf (z.B. „Ja, Papa ist weg. Er ist bei der Arbeit.“ oder „Ja, Papa kommt gleich.“ zeigt Deinem Kind, dass es verstanden wird und mit seinem Sprechen etwas bewirken kann.",
+        "text_en": "With so-called one-word sentences, a child can mean very different things depending on the situation and intonation. The exclamation “Daddy!” can mean “Daddy's back!”, “Daddy, come here!” or “Where's Daddy?” Your joy and your response (e.g., \"Yes, Daddy's gone. He's at work“ or ”Yes, Daddy will be here soon\" shows your child that they are understood and that their speech can have an effect.",
+        "extra_info_de": "",
+        "extra_info_en": "",
+        "file": ""
+    }
+},
+{
+    "model": "content.contentblock",
+    "pk": 66,
+    "fields": {
+        "step": 44,
+        "order": 7,
+        "block_type": "text",
+        "text_de": "Ein kleines Sprachwunder erwacht: Im zweiten Lebensjahr versteht und spricht Dein Kind immer mehr Wörter. Schon bald wird ein Kind Wörter zu einem kleinen Satz verbinden, z.B. „Mama weg“, „Da Ball!“. Damit ist ein wichtiger Meilenstein erreicht.",
+        "text_en": "A little language miracle awakens: In their second year, your child understands and speaks more and more words. Soon, your child will combine words into small sentences, e.g., “Mama gone,” “There ball!” This marks an important milestone.",
+        "extra_info_de": "",
+        "extra_info_en": "",
+        "file": ""
+    }
+},
+{
+    "model": "content.contentblock",
+    "pk": 67,
+    "fields": {
+        "step": 44,
+        "order": 8,
+        "block_type": "text",
+        "text_de": "Warum sagt Max „Max Ball spielen“?: Bis zum vierten Geburtstag wächst der Wortschatz auf über 1.000 Wörter! Diese Wörter zu richtigen Sätzen zu kombinieren, braucht viel Übung. Die Meisterleistung eines Kindes ist, dass es die Regeln einer Sprache heraushört, analysiert und Schritt für Schritt lernt.  Es braucht Zeit und ein direktes Sprachvorbild, damit aus „Toni macht.“, „Das hat Toni macht“ schließlich „Das Bild habe ich für Dich gemalt.“ wird.  Videos, Filme, Cartoons,… in Handy, Tablet oder Fernsehen können Dich als Gesprächspartner*in  nicht ersetzen!",
+        "text_en": "Why does Max say “Max play ball”? By their fourth birthday, children's vocabulary grows to over 1,000 words! Combining these words into correct sentences takes a lot of practice. The remarkable achievement of a child is that they hear the rules of a language, analyze them, and learn them step by step.  It takes time and a direct language role model for “Toni does” and “Toni did that” to eventually become “I painted this picture for you.” Videos, movies, cartoons, etc. on cell phones, tablets, or television cannot replace you as a conversation partner!",
+        "extra_info_de": "",
+        "extra_info_en": "",
+        "file": ""
+    }
+},
+{
+    "model": "content.contentblock",
+    "pk": 68,
+    "fields": {
+        "step": 44,
+        "order": 9,
+        "block_type": "text",
+        "text_de": "Die Zunge übt noch: Falsche Aussprache von Wörtern, wie „tomm!“ statt „komm!“ oder „Dabel“ statt „Gabel“ sind normal. Die Muskulatur muss die richtige Aussprache der Laute erst trainieren. Auch dabei hilft Dein Sprachvorbild. Lautvertauschungen und -auslassungen verschwinden meist bis zum fünften Lebensjahr.",
+        "text_en": "The tongue is still practicing: Incorrect pronunciation of words, such as “tomm!” instead of “komm!” or ‘Dabel’ instead of “Gabel,” is normal. The muscles first have to train themselves to pronounce the sounds correctly. Your speech model also helps with this. Sound substitutions and omissions usually disappear by the age of five.",
+        "extra_info_de": "",
+        "extra_info_en": "",
+        "file": ""
+    }
+},
+{
+    "model": "content.contentblock",
+    "pk": 69,
+    "fields": {
+        "step": 44,
+        "order": 10,
+        "block_type": "text",
+        "text_de": "Warum kein „ Jetzt Ham-Ham!“ oder „Willst Du heia machen?“ Babysprache ist süß, aber wie die Dinge richtig heißen, lernt ein Kind, in dem Du sie richtig benennst und ganze Sätze sprichst.  Du bist das wichtigste Sprachvorbild für Dein Kind!",
+        "text_en": "Why not say “Now ham-ham!” or “Do you want to go to sleep?” Baby talk is cute, but children learn the correct names for things when you call them by their proper names and speak in complete sentences. You are your child's most important language role model!",
+        "extra_info_de": "",
+        "extra_info_en": "",
+        "file": ""
+    }
+},
+{
+    "model": "content.contentblock",
+    "pk": 70,
+    "fields": {
+        "step": 52,
+        "order": 1,
+        "block_type": "text",
+        "text_de": "Die Sprachentwicklung verläuft bei jedem Kind ein wenig anders. Sie wird vom Temperament, den individuellen Voraussetzungen des Kindes aber auch von der sprachlichen Anregung, die ein Kind erhält beeinflusst. Die hier beschriebenen „Meilensteine“ sind deshalb nur Orientierungspunkte und zeigen, wie sich die Sprache bei den meisten Kindern entwickelt.",
+        "text_en": "Language development varies slightly from child to child. It is influenced by the child's temperament and individual circumstances, but also by the linguistic stimulation they receive. The “milestones” described here are therefore only guidelines and show how language develops in most children.",
+        "extra_info_de": "",
+        "extra_info_en": "",
+        "file": ""
+    }
+},
+{
+    "model": "content.contentblock",
+    "pk": 71,
+    "fields": {
+        "step": 52,
+        "order": 2,
+        "block_type": "milestone",
+        "text_de": "Bis 6 Monate",
+        "text_en": "Up to 6 months",
+        "extra_info_de": "In den ersten Monaten zeigt Dein Baby Bedürfnisse durch Schreien, Gurren und erste Lalllaute. Es unterscheidet Stimmen und Sprachmelodien und erkennt vertraute Stimmen. Ab dem 5. bis 6. Monat bildet es Silbenketten wie „da-da“ und dreht den Kopf zu Geräuschquellen, die es hört. Bei fehlender Reaktion auf eine Geräuschquelle oder wenn Ihr Baby plötzlich verstummt, solltest Du das Hören überprüfen lassen.",
+        "extra_info_en": "In the first few months, your baby expresses its needs by crying, cooing, and making its first babbling sounds. It distinguishes voices and intonations and recognizes familiar voices. From 5 to 6 months, it forms syllable chains like \"da-da\" and turns its head toward sounds it hears. If there is no reaction to a sound or if your baby suddenly becomes silent, you should have its hearing checked.",
+        "file": ""
+    }
+},
+{
+    "model": "content.contentblock",
+    "pk": 72,
+    "fields": {
+        "step": 52,
+        "order": 3,
+        "block_type": "milestone",
+        "text_de": "6-12 Monate",
+        "text_en": "6-12 months",
+        "extra_info_de": "Ihr Kind beginnt Wörter zu erkennen, auf Gegenstände zu Zeigen und Handlungen nachzuahmen.  Es nutzt Gesten zur Kommunikation, was den Übergang zu ersten Wörtern vorbereitet.",
+        "extra_info_en": "Your child begins to recognize words, point at objects, and imitate actions. They use gestures to communicate, preparing for the transition to speaking their first words.",
+        "file": ""
+    }
+},
+{
+    "model": "content.contentblock",
+    "pk": 73,
+    "fields": {
+        "step": 52,
+        "order": 3,
+        "block_type": "milestone",
+        "text_de": "12-24 Monate",
+        "text_en": "12–24 months",
+        "extra_info_de": "Das Kind versteht einfache Aufforderungen („Gib es mir“) und spricht erste Wörter wie „Mama“ oder Lautmalereien. Der Wortschatz wächst langsam und wird oft mit Zeigen kombiniert. Der Wortschatz, den das Kind versteht, ist zu diesem Zeitpunkt viel grösser, als die Wörter, die es selbst sprechen kann. Es reagiert auf seinen Namen und ahmt Laute sowie Mimik nach.\r\nAb etwa dem 18. Lebensmonat bildet das Kind Zwei-Wortsätze („Mama da“, „Bager haben“), es nutzt die Sprachmelodie, um Fragen zu stellen („Da?“). Der Wortschatz entwickelt sich nun rasant, so dass viele Kinder zum Ende des 2. Lebensjahres etwa 300 Wörter sprechen können.\r\n\r\nLaute, die das Kind in dieser Zeit lernt: „m, p, d“ / ab dem 18. Lebensmonat auch „n, b“.",
+        "extra_info_en": "The child understands simple requests (“Give it to me”) and speaks first words like “Mama” or makes onomatopoeic sounds. Vocabulary grows slowly and is often combined with pointing. The vocabulary the child understands at this stage is much larger than the words they can speak themselves. They respond to their name and imitate sounds and facial expressions.\r\nFrom about 18 months, the child forms two-word sentences (“Mama there,” “Have a digger”) and uses intonation to ask questions (“There?”). Vocabulary now develops rapidly, so that many children can speak about 300 words by the end of their second year.\r\n\r\nSounds the child learns during this time: “m,” “p,” “d” / from 18 months also “n,” “b”.",
+        "file": ""
+    }
+},
+{
+    "model": "content.contentblock",
+    "pk": 74,
+    "fields": {
+        "step": 52,
+        "order": 4,
+        "block_type": "milestone",
+        "text_de": "2-3 Jahre",
+        "text_en": "2–3 years",
+        "extra_info_de": "Der Wortschatz nimmt weiter zu und das Kind nutzt zunehmend längere Wortsätze. Es kann kurzen Geschichten zuhören und versteht nun schwierigere Sätze. \r\n\r\nLaute, die das Kind in dieser Zeit lernt: „w, f, l, t, ch2 („ach“), h, k, ng, s“ (Lispeln ist noch bis zum 6. Lebensjahr normal).",
+        "extra_info_en": "Vocabulary continues to expand, and the child increasingly uses longer sentences. They can listen to short stories and now understand more complex sentences.\r\n\r\nSounds the child learns during this time: \"w, f, l, t, ch2 ('ach.'), h, k, ng, s\" (Lisping is still normal until age 6)",
+        "file": ""
+    }
+},
+{
+    "model": "content.contentblock",
+    "pk": 75,
+    "fields": {
+        "step": 52,
+        "order": 5,
+        "block_type": "milestone",
+        "text_de": "3-4 Jahre",
+        "text_en": "3–4 years",
+        "extra_info_de": "Das Kind versteht nun das meiste, was man zu ihm sagt und die Stellung der Wörter in seinen Sätzen ist meistens richtig. Es stellt viele „warum“-Fragen und auch Personen, die das Kind nicht kennen, verstehen es gut.",
+        "extra_info_en": "The child now understands most of what is said to them, and the word order in their sentences is usually correct. They ask many \"why\" questions, and even people who don't know them understand them well.",
+        "file": ""
+    }
+},
+{
+    "model": "content.contentblock",
+    "pk": 76,
+    "fields": {
+        "step": 52,
+        "order": 6,
+        "block_type": "milestone",
+        "text_de": "Ab 4 Jahre",
+        "text_en": "From age 4",
+        "extra_info_de": "Das Kind kann nun meist alle Fragen aus dem eigenen Lebensumfeld verstehen und bildet überwiegend richtige und zunehmend schwierigere Sätze \r\n\r\nLaute, die das Kind in dieser Zeit lernt: „ch1 (ich), dr, tr, kr, kn, schl“\r\nAb dem 5. Lebensjahr sind alle Laute vorhanden (Zischlaute „s“ sollten ab dem 6. Lebensjahr korrekt gebildet werden.",
+        "extra_info_en": "The child can now usually understand all questions from their own environment and forms mostly correct and increasingly complex sentences.\r\n\r\nSounds the child learns during this time: \"ch1 (ich), dr, tr, kr, kn, schl\"\r\n\r\nFrom age 5, all sounds are present (sibilant sounds \"s\" should be formed correctly from age 6).",
+        "file": ""
+    }
+},
+{
+    "model": "content.contentblock",
+    "pk": 77,
+    "fields": {
+        "step": 59,
+        "order": 1,
+        "block_type": "text",
+        "text_de": "Kinder lernen Sprache und Sprechen im täglichen Leben – beim Anziehen, Essen, Spielen oder Kuscheln. Diese Alltagssituationen bieten natürliche Gelegenheiten, Wörter zu hören, zu verstehen und selbst zu verwenden. Je öfter Kinder aktiven Kontakt zur Sprache haben, desto besser verbinden sie Wörter mit Handlungen und Gefühlen. Alltagsnahe Gespräche unterstützen besonders gut das Sprachverständnis, weil Sprache hier mit Sinn und Beziehung verknüpft ist.",
+        "text_en": "Children learn language and speech in everyday life – while getting dressed, eating, playing, or cuddling. These everyday situations offer natural opportunities to hear, understand, and use words. The more often children have active contact with language, the better they connect words with actions and feelings. Everyday conversations are particularly effective in supporting language comprehension because language is linked to meaning and relationships.",
+        "extra_info_de": "",
+        "extra_info_en": "",
+        "file": ""
+    }
+},
+{
+    "model": "content.contentblock",
+    "pk": 78,
+    "fields": {
+        "step": 60,
+        "order": 1,
+        "block_type": "text",
+        "text_de": "Wenn Eltern ihr eigenes Handeln mit Sprache begleiten („Ich wasche deine Hände“) oder Aktivitäten des Kindes benennen („Du baust einen hohen Turm“), entsteht eine enge Verknüpfung zwischen Wort, Handlung und Bedeutung. Dieses Prinzip des sogenannten „self talk“ und „parallel talk“ gilt als wichtige Methode früher Sprachförderung.\r\nKinder verstehen Wortbedeutungen schneller, wenn Sprache mit dem Geschehen um sie herum verbunden ist. Besonders in ruhigen, routinierten Momenten (z.B. Wickeln, Essen, Anziehen) sind sie aufnahmebereit – weil sie emotional gebunden und ungestresst sind. Nutze also diese Momente um die Sprachentwicklung deines Kindes zu fördern.",
+        "text_en": "When parents accompany their own actions with language (\"I'm washing your hands\") or name their child's activities (\"You're building a tall tower\"), a close connection is created between word, action, and meaning. This principle of so-called \"self-talk\" and \"parallel talk\" is considered an important method for early language development.\r\n\r\nChildren understand word meanings more quickly when language is connected to what's happening around them. They are particularly receptive during calm, routine moments (e.g., diaper changes, feedings, dressing) because they are emotionally connected and unstressed. Use these moments to promote your child's language development.",
+        "extra_info_de": "",
+        "extra_info_en": "",
+        "file": ""
+    }
+},
+{
+    "model": "content.contentblock",
+    "pk": 79,
+    "fields": {
+        "step": 67,
+        "order": 1,
+        "block_type": "text",
+        "text_de": "Schaue Dir dies Video an über sprachförderndes/ hemmendes Verhalten. Was fällt Dir dabei auf? Erinnere Dich zurück an die vorher besprochenen Punkte aus den Lernmodul \"Wie Du Dein Kind in der Sprachentwicklung unterstützen kannst\".",
+        "text_en": "Watch this video on language-promoting vs. language-inhibiting behavior. What do you notice? Think back to the points previously discussed in the learning module 'How to support your child's language development'.",
+        "extra_info_de": "",
+        "extra_info_en": "",
+        "file": ""
+    }
+},
+{
+    "model": "content.contentblock",
+    "pk": 80,
+    "fields": {
+        "step": 67,
+        "order": 2,
+        "block_type": "video",
+        "text_de": "",
+        "text_en": "",
+        "extra_info_de": "",
+        "extra_info_en": "",
+        "file": "module_blocks/verhalten_UNa2vJP.mp4"
+    }
+},
+{
+    "model": "content.quizquestion",
+    "pk": 56,
+    "fields": {
+        "step": 46,
+        "question_video": "",
+        "question_text_de": "Ab wann beginnt die Sprachentwicklung?",
+        "question_text_en": "When does language development begin?",
+        "order": 1,
+        "option_a_de": "Mit der Geburt.",
+        "option_a_en": "At birth.",
+        "option_b_de": "Im Mutterleib",
+        "option_b_en": "In the womb.",
+        "option_c_de": "Mit dem ersten Lallen (3. Monat).",
+        "option_c_en": "With the first babbling (3rd month).",
+        "option_d_de": "Mit dem ersten Wort (ca. 12. Monat)",
+        "option_d_en": "With the first word (approx. 12th month).",
+        "video_option_a": "",
+        "video_option_b": "",
+        "video_option_c": "",
+        "video_option_d": "",
+        "correct_answer": "B"
+    }
+},
+{
+    "model": "content.quizquestion",
+    "pk": 57,
+    "fields": {
+        "step": 46,
+        "question_video": "",
+        "question_text_de": "Was bedeutet der erste Schrei für das Baby?",
+        "question_text_en": "What does a baby's first cry mean?",
+        "order": 2,
+        "option_a_de": "Ein Zeichen von Unbehagen.",
+        "option_a_en": "A sign of discomfort.",
+        "option_b_de": "Ein Training für starke Lungen.",
+        "option_b_en": "Training for strong lungs.",
+        "option_c_de": "Der Beginn der sprachlichen Kommunikation.",
+        "option_c_en": "The beginning of verbal communication.",
+        "option_d_de": "Eine angeborene Reaktion ohne Bedeutung.",
+        "option_d_en": "An innate reaction with no meaning.",
+        "video_option_a": "",
+        "video_option_b": "",
+        "video_option_c": "",
+        "video_option_d": "",
+        "correct_answer": "C"
+    }
+},
+{
+    "model": "content.quizquestion",
+    "pk": 58,
+    "fields": {
+        "step": 46,
+        "question_video": "",
+        "question_text_de": "Ab wann beginnen Babys zu lallen?",
+        "question_text_en": "When do babies start babbling?",
+        "order": 3,
+        "option_a_de": "Mit 1. Lebensmonat.",
+        "option_a_en": "At 1 month old.",
+        "option_b_de": "Mit 6. Lebensmonat.",
+        "option_b_en": "At 6 months old.",
+        "option_c_de": "Mit 9. Lebensmonat.",
+        "option_c_en": "At 9 months old.",
+        "option_d_de": "Mit 3. Lebensmonat.",
+        "option_d_en": "At 3 months old.",
+        "video_option_a": "",
+        "video_option_b": "",
+        "video_option_c": "",
+        "video_option_d": "",
+        "correct_answer": "D"
+    }
+},
+{
+    "model": "content.quizquestion",
+    "pk": 59,
+    "fields": {
+        "step": 46,
+        "question_video": "",
+        "question_text_de": "Was sind \"Einwortsätze\"?",
+        "question_text_en": "What are \"one-word sentences\"?",
+        "order": 4,
+        "option_a_de": "Einzelne Wörter, die ganze Sätze bedeuten können.",
+        "option_a_en": "Individual words that can mean whole sentences.",
+        "option_b_de": "Das erste Lallen des Babys.",
+        "option_b_en": "A baby's first babbling.",
+        "option_c_de": "Das Sprechen von nur einem Wort pro Tag.",
+        "option_c_en": "Speaking only one word per day.",
+        "option_d_de": "Die Phase vor dem Lallen.",
+        "option_d_en": "The phase before babbling.",
+        "video_option_a": "",
+        "video_option_b": "",
+        "video_option_c": "",
+        "video_option_d": "",
+        "correct_answer": "A"
+    }
+},
+{
+    "model": "content.quizquestion",
+    "pk": 60,
+    "fields": {
+        "step": 46,
+        "question_video": "",
+        "question_text_de": "Warum sollten Eltern nicht ständig Babysprach verwenden?",
+        "question_text_en": "Why should parents not constantly use baby talk?",
+        "order": 5,
+        "option_a_de": "Weil Babysprache dem Selbstwertgefühl schadet.",
+        "option_a_en": "Because baby talk damages self-esteem.",
+        "option_b_de": "Weil das Kind sonst nicht lernt, wie Dinge wirklich heißen.",
+        "option_b_en": "Because otherwise the child will not learn what things are really called.",
+        "option_c_de": "Weil es die Eltern anstrengt.",
+        "option_c_en": "Because it is tiring for the parents.",
+        "option_d_de": "Weil Babys es nicht verstehen können.",
+        "option_d_en": "Because babies cannot understand it.",
+        "video_option_a": "",
+        "video_option_b": "",
+        "video_option_c": "",
+        "video_option_d": "",
+        "correct_answer": "B"
+    }
+},
+{
+    "model": "content.quizquestion",
+    "pk": 61,
+    "fields": {
+        "step": 46,
+        "question_video": "",
+        "question_text_de": "Was ist die \"Zweiwortphase\"?",
+        "question_text_en": "What is the \"two-word phase\"?",
+        "order": 6,
+        "option_a_de": "Das Stadium, in dem das Kind zwei Sprachen spricht.",
+        "option_a_en": "The stage when a child speaks two languages.",
+        "option_b_de": "Das Kombinieren von zwei Wörtern zu kleineren Sätzen.",
+        "option_b_en": "Combining two words into small sentences.",
+        "option_c_de": "Das erste Sprechen von Wörtern mit zwei Silben.",
+        "option_c_en": "First speaking words with two syllables.",
+        "option_d_de": "Das Verstehen von zwei verschiedenen Sprechern.",
+        "option_d_en": "Understanding two different speakers.",
+        "video_option_a": "",
+        "video_option_b": "",
+        "video_option_c": "",
+        "video_option_d": "",
+        "correct_answer": "B"
+    }
+},
+{
+    "model": "content.quizquestion",
+    "pk": 62,
+    "fields": {
+        "step": 46,
+        "question_video": "",
+        "question_text_de": "Wie viele Wörter spricht ein 4-jähriges Kind?",
+        "question_text_en": "How many words does a 4-year-old child speak?",
+        "order": 7,
+        "option_a_de": "500 Wörter.",
+        "option_a_en": "500 words.",
+        "option_b_de": "750 Wörter.",
+        "option_b_en": "750 words.",
+        "option_c_de": "Über 1.000 Wörter.",
+        "option_c_en": "Over 1,000 words.",
+        "option_d_de": "Über 4.000 Wörter.",
+        "option_d_en": "Over 4,000 words.",
+        "video_option_a": "",
+        "video_option_b": "",
+        "video_option_c": "",
+        "video_option_d": "",
+        "correct_answer": "C"
+    }
+},
+{
+    "model": "content.quizquestion",
+    "pk": 63,
+    "fields": {
+        "step": 46,
+        "question_video": "",
+        "question_text_de": "Welche Aussage zu Babysprache ist richtig?",
+        "question_text_en": "Which statement about baby talk is correct?",
+        "order": 8,
+        "option_a_de": "Babysprache sollte gar nicht verwendet werden.",
+        "option_a_en": "Baby talk should not be used at all.",
+        "option_b_de": "Babysprache ist in den ersten Monaten sinnvoll, später sollten Eltern aber klar und in vollständigen Sätzen sprechen.",
+        "option_b_en": "Baby talk is useful in the first few months, but later on parents should speak clearly and in complete sentences",
+        "option_c_de": "Babysprache fördert die Sprachentwicklung optimal.",
+        "option_c_en": "Baby talk optimally promotes language development.",
+        "option_d_de": "Babysprache hat keine Auswirkungen auf die Sprachentwicklung.",
+        "option_d_en": "Baby talk has no effect on language development.",
+        "video_option_a": "",
+        "video_option_b": "",
+        "video_option_c": "",
+        "video_option_d": "",
+        "correct_answer": "B"
+    }
+},
+{
+    "model": "content.quizquestion",
+    "pk": 64,
+    "fields": {
+        "step": 58,
+        "question_video": "quiz_videos/V1-0001_corrective_feedback00000500_S02odFd.mp4",
+        "question_text_de": "Schaue Dir die Videos genau an und wähle das richtige Verhalten nach dem \"corrective feedback\" aus!",
+        "question_text_en": "Watch the videos carefully and choose the right behavior based on the corrective feedback!",
+        "order": 1,
+        "option_a_de": null,
+        "option_a_en": null,
+        "option_b_de": null,
+        "option_b_en": null,
+        "option_c_de": null,
+        "option_c_en": null,
+        "option_d_de": null,
+        "option_d_en": null,
+        "video_option_a": "quiz_options/V1-0002_corrective_feedback00000725_85Qn6gJ.mp4",
+        "video_option_b": "quiz_options/V1-0003_corrective_feedback00001200_E6yeDkU.mp4",
+        "video_option_c": "quiz_options/V1-0004_corrective_feedback00001900_xn3bzmK.mp4",
+        "video_option_d": "quiz_options/V1-0005_corrective_feedback00002575_gUxFaqG.mp4",
+        "correct_answer": "B"
+    }
+},
+{
+    "model": "content.quizquestion",
+    "pk": 65,
+    "fields": {
+        "step": 51,
+        "question_video": "",
+        "question_text_de": "Babys beginnen in einem bestimmten Zeitraum damit, Silbenketten wie „da-da“ zu bilden. Welches Alter ist hierfür typisch?",
+        "question_text_en": "Babies begin forming syllable chains like \"da-da\" at a certain age. What age is typical for this?",
+        "order": 1,
+        "option_a_de": "Ab dem 5. bis 6. Monat",
+        "option_a_en": "From 5 to 6 months",
+        "option_b_de": "Erst ab dem 10. Monat",
+        "option_b_en": "Only from 10 months",
+        "option_c_de": "Ab dem 4. Monat",
+        "option_c_en": "From 4 months",
+        "option_d_de": "Ab dem 2. Monat",
+        "option_d_en": "From 2 months",
+        "video_option_a": "",
+        "video_option_b": "",
+        "video_option_c": "",
+        "video_option_d": "",
+        "correct_answer": "A"
+    }
+},
+{
+    "model": "content.quizquestion",
+    "pk": 66,
+    "fields": {
+        "step": 51,
+        "question_video": "",
+        "question_text_de": "Was schätzt Du: Wie viele Wörter können viele Kinder am Ende des 2. Lebensjahres (24 Monate) durchschnittlich sprechen?",
+        "question_text_en": "What do you think: How many words can most children speak on average by the end of their second year (24 months)?",
+        "order": 2,
+        "option_a_de": "Über 1000 Wörter",
+        "option_a_en": "Over 1000 words",
+        "option_b_de": "Etwa 300 Wörter",
+        "option_b_en": "Around 300 words",
+        "option_c_de": "Etwa 50 Wörter",
+        "option_c_en": "Around 50 words",
+        "option_d_de": "Etwa 100 Wörter",
+        "option_d_en": "Around 100 words",
+        "video_option_a": "",
+        "video_option_b": "",
+        "video_option_c": "",
+        "video_option_d": "",
+        "correct_answer": "B"
+    }
+},
+{
+    "model": "content.quizquestion",
+    "pk": 67,
+    "fields": {
+        "step": 51,
+        "question_video": "",
+        "question_text_de": "In welcher Phase beginnen Kinder normalerweise, die Stellung der Wörter in Sätzen meist richtig zu verwenden und viele „Warum“-Fragen zu stellen?",
+        "question_text_en": "At what stage do children typically begin to use the correct word order in sentences and ask many \"why\" questions?",
+        "order": 3,
+        "option_a_de": "Erst ab 5 Jahren",
+        "option_a_en": "Only from age 5",
+        "option_b_de": "Zwischen 2 und 3 Jahren",
+        "option_b_en": "Between 2 and 3 years old",
+        "option_c_de": "Zwischen 12 und 24 Monaten",
+        "option_c_en": "Between 12 and 24 months",
+        "option_d_de": "Zwischen 3 und 4 Jahren",
+        "option_d_en": "Between 3 and 4 years old",
+        "video_option_a": "",
+        "video_option_b": "",
+        "video_option_c": "",
+        "video_option_d": "",
+        "correct_answer": "D"
+    }
+},
+{
+    "model": "content.quizquestion",
+    "pk": 68,
+    "fields": {
+        "step": 51,
+        "question_video": "",
+        "question_text_de": "Bestimmte Laute sind schwierig zu bilden. Bis zu welchem Alter ist es laut den Meilensteinen völlig normal, wenn ein Kind noch lispelt?",
+        "question_text_en": "Certain sounds are difficult to pronounce. According to developmental milestones, up to what age is it completely normal for a child to still lisp?",
+        "order": 4,
+        "option_a_de": "Bis zum 6. Lebensjahr",
+        "option_a_en": "Up to age 6",
+        "option_b_de": "Bis zum 4. Lebensjahr",
+        "option_b_en": "Up to age 4",
+        "option_c_de": "Bis zum 3. Lebensjahr",
+        "option_c_en": "Up to age 3",
+        "option_d_de": "Das sollte sofort ab dem ersten Wort korrigiert werden.",
+        "option_d_en": "This should be corrected immediately after the first word.",
+        "video_option_a": "",
+        "video_option_b": "",
+        "video_option_c": "",
+        "video_option_d": "",
+        "correct_answer": "A"
+    }
+},
+{
+    "model": "content.quizquestion",
+    "pk": 69,
+    "fields": {
+        "step": 51,
+        "question_video": "",
+        "question_text_de": "Ab wann beginnen Kinder meist, Wörter zu erkennen, auf Gegenstände zu zeigen und Handlungen nachzuahmen?",
+        "question_text_en": "At what age do children typically begin to recognize words, point at objects, and imitate actions?",
+        "order": 5,
+        "option_a_de": "Ab dem 2. Geburtstag",
+        "option_a_en": "From their second birthday",
+        "option_b_de": "Zwischen 6 und 12 Monaten",
+        "option_b_en": "Between 6 and 12 months",
+        "option_c_de": "Bereits ab 3 Monaten",
+        "option_c_en": "As early as 3 months",
+        "option_d_de": "Erst ab 18 Monaten",
+        "option_d_en": "Only from 18 months",
+        "video_option_a": "",
+        "video_option_b": "",
+        "video_option_c": "",
+        "video_option_d": "",
+        "correct_answer": "B"
+    }
+},
+{
+    "model": "content.quizquestion",
+    "pk": 70,
+    "fields": {
+        "step": 43,
+        "question_video": "",
+        "question_text_de": "Ab welchem Alter beginnt ein Baby normalerweise damit, bewusst verschiedene Laute zu benutzen und diese zu Silbenketten wie „mamamama“ oder „dadada“ zu kombinieren?",
+        "question_text_en": "At what age does a baby typically begin consciously using different sounds and combining them into syllable chains like \"mamamama\" or \"dadada\"?",
+        "order": 1,
+        "option_a_de": "Bereits ab dem 2. Monat",
+        "option_a_en": "As early as 2 months",
+        "option_b_de": "Ab dem 4. Monat",
+        "option_b_en": "From 4 months",
+        "option_c_de": "Ab dem 6. Monat (halbes Jahr)",
+        "option_c_en": "From 6 months (half a year)",
+        "option_d_de": "Erst ab dem 10. Monat",
+        "option_d_en": "Only from 10 months",
+        "video_option_a": "",
+        "video_option_b": "",
+        "video_option_c": "",
+        "video_option_d": "",
+        "correct_answer": "C"
+    }
+},
+{
+    "model": "content.quizquestion",
+    "pk": 71,
+    "fields": {
+        "step": 43,
+        "question_video": "",
+        "question_text_de": "Der Wortschatz-Boom mit zwei Jahren\r\nWie viele Wörter können viele Kinder am Ende des 2. Lebensjahres (24 Monate) bereits aktiv sprechen?",
+        "question_text_en": "The Vocabulary Boom at Age 2\r\nHow many words can many children actively speak by the end of their second year (24 months)?",
+        "order": 1,
+        "option_a_de": "Etwa 50 Wörter",
+        "option_a_en": "About 50 words",
+        "option_b_de": "Etwa 150 Wörter",
+        "option_b_en": "About 150 words",
+        "option_c_de": "Etwa 300 Wörter",
+        "option_c_en": "About 300 words",
+        "option_d_de": "Über 500 Wörter",
+        "option_d_en": "Over 500 words",
+        "video_option_a": "",
+        "video_option_b": "",
+        "video_option_c": "",
+        "video_option_d": "",
+        "correct_answer": "C"
+    }
+},
+{
+    "model": "content.quizquestion",
+    "pk": 72,
+    "fields": {
+        "step": 43,
+        "question_video": "",
+        "question_text_de": "Die magische Wortgrenze für Sätze\r\nBis zum vierten Geburtstag wächst der Wortschatz eines Kindes gewaltig an. Auf wie viele Wörter schätzt du ihn in diesem Alter?",
+        "question_text_en": "The Magic Word Limit for Sentences\r\nA child's vocabulary grows tremendously by their fourth birthday. How many words do you estimate they have at this age?",
+        "order": 1,
+        "option_a_de": "Auf ca. 500 Wörter",
+        "option_a_en": "Approximately 500 words",
+        "option_b_de": "Auf ca. 800 Wörter",
+        "option_b_en": "Approximately 800 words",
+        "option_c_de": "Auf über 1.000 Wörter",
+        "option_c_en": "Over 1,000 words",
+        "option_d_de": "Auf genau 2.000 Wörter",
+        "option_d_en": "Exactly 2,000 words",
+        "video_option_a": "",
+        "video_option_b": "",
+        "video_option_c": "",
+        "video_option_d": "",
+        "correct_answer": "C"
+    }
+},
+{
+    "model": "content.quizquestion",
+    "pk": 73,
+    "fields": {
+        "step": 43,
+        "question_video": "",
+        "question_text_de": "Geduld bei der Aussprache\r\nBestimmte Laute und die korrekte Aussprache brauchen Zeit. Bis zu welchem Alter ist es völlig normal, wenn ein Kind bei schwierigen Lauten noch lispelt?",
+        "question_text_en": "Patience with Pronunciation\r\nCertain sounds and their correct pronunciation take time. Up to what age is it completely normal for a child to still lisp when pronouncing difficult sounds?",
+        "order": 4,
+        "option_a_de": "Bis zum 3. Lebensjahr",
+        "option_a_en": "Up to age 3",
+        "option_b_de": "Bis zum 4. Lebensjahr",
+        "option_b_en": "Up to age 4",
+        "option_c_de": "Bis zum 5. Lebensjahr",
+        "option_c_en": "Up to age 5",
+        "option_d_de": "Bis zum 6. Lebensjahr",
+        "option_d_en": "Up to age 6",
+        "video_option_a": "",
+        "video_option_b": "",
+        "video_option_c": "",
+        "video_option_d": "",
+        "correct_answer": "D"
+    }
+},
+{
+    "model": "content.quizquestion",
+    "pk": 74,
+    "fields": {
+        "step": 43,
+        "question_video": "",
+        "question_text_de": "Ab wann beginnen Babys normalerweise, bekannte Wörter wie ihren eigenen Namen zu verstehen oder auf Gegenstände zu zeigen, wenn man sie danach fragt (z.B. „Wo ist der Ball?“)?",
+        "question_text_en": "Understanding Before Speaking\r\nAt what age do babies typically begin to understand familiar words like their own name or to point to objects when asked (e.g., \"Where is the ball?\")?",
+        "order": 5,
+        "option_a_de": "Ab dem 3. Monat",
+        "option_a_en": "From 3 months",
+        "option_b_de": "Ab dem 6. Monat",
+        "option_b_en": "From 6 months",
+        "option_c_de": "Ab dem 9. bis 12. Monat",
+        "option_c_en": "From 9 to 12 months",
+        "option_d_de": "Erst nach dem 15. Monat",
+        "option_d_en": "Only after 15 months",
+        "video_option_a": "",
+        "video_option_b": "",
+        "video_option_c": "",
+        "video_option_d": "",
+        "correct_answer": "C"
+    }
+},
+{
+    "model": "content.quizquestion",
+    "pk": 75,
+    "fields": {
+        "step": 55,
+        "question_video": "",
+        "question_text_de": "Wenn du dein eigenes Handeln sprachlich begleitest (z. B. „Ich wasche deine Hände“), was hilft das deinem Kind am meisten?",
+        "question_text_en": "When you verbally accompany your own actions (e.g., \"I'm washing your hands\"), what does this help your child most?",
+        "order": 1,
+        "option_a_de": "Es lernt, schneller Befehle zu befolgen.",
+        "option_a_en": "They learn to follow instructions more quickly.",
+        "option_b_de": "Es wird früher selbstständig beim Waschen.",
+        "option_b_en": "They become independent at washing earlier.",
+        "option_c_de": "Es entsteht eine enge Verknüpfung zwischen Wort, Handlung und Bedeutung.",
+        "option_c_en": "A close connection is created between word, action, and meaning.",
+        "option_d_de": "Es wird dadurch besonders ruhig und schläfrig.",
+        "option_d_en": "This makes them especially calm and sleepy.",
+        "video_option_a": "",
+        "video_option_b": "",
+        "video_option_c": "",
+        "video_option_d": "",
+        "correct_answer": "C"
+    }
+},
+{
+    "model": "content.quizquestion",
+    "pk": 76,
+    "fields": {
+        "step": 55,
+        "question_video": "",
+        "question_text_de": "Wie viele verschiedene Laute kann ein Baby bereits im Mutterleib unterscheiden?",
+        "question_text_en": "How many different sounds can a baby distinguish in the womb?",
+        "order": 2,
+        "option_a_de": "Gar keine, es hört nur Rauschen.",
+        "option_a_en": "None at all, it only hears noise.",
+        "option_b_de": "Es versteht bereits erste Wörter.",
+        "option_b_en": "It already understands its first words.",
+        "option_c_de": "Es unterscheidet bereits Stimmen und Rhythmen.",
+        "option_c_en": "t already distinguishes voices and rhythms.",
+        "option_d_de": "Nur sehr laute Knallgeräusche.",
+        "option_d_en": "Only very loud bangs.",
+        "video_option_a": "",
+        "video_option_b": "",
+        "video_option_c": "",
+        "video_option_d": "",
+        "correct_answer": "C"
+    }
+},
+{
+    "model": "content.quizquestion",
+    "pk": 77,
+    "fields": {
+        "step": 51,
+        "question_video": "",
+        "question_text_de": "Wie groß ist der Unterschied zwischen den Wörtern, die ein 2-jähriges Kind versteht, und denen, die es selbst sprechen kann?",
+        "question_text_en": "How big is the difference between the words a 2-year-old understands and the words they can actually say?",
+        "order": 3,
+        "option_a_de": "Es spricht meist mehr, als es eigentlich versteht.",
+        "option_a_en": "hey usually speak more than they understand.",
+        "option_b_de": "Es versteht genau so viel, wie es spricht.",
+        "option_b_en": "They understand exactly as much as they speak.",
+        "option_c_de": "Das Verständnis ist viel größer als der aktive Wortschatz.",
+        "option_c_en": "Their understanding is much greater than their active vocabulary.",
+        "option_d_de": "Es gibt keinen messbaren Unterschied.",
+        "option_d_en": "There is no measurable difference.",
+        "video_option_a": "",
+        "video_option_b": "",
+        "video_option_c": "",
+        "video_option_d": "",
+        "correct_answer": "C"
+    }
+},
+{
+    "model": "content.quizquestion",
+    "pk": 78,
+    "fields": {
+        "step": 51,
+        "question_video": "",
+        "question_text_de": "Wie oft muss ein Kind ein neues Wort in verschiedenen Situationen hören, bis es dieses in seinen eigenen Wortschatz aufnimmt?",
+        "question_text_en": "How many times does a child need to hear a new word in different situations before adding it to their own vocabulary?",
+        "order": 4,
+        "option_a_de": "1 bis 5 Mal.",
+        "option_a_en": "1 to 5 times.",
+        "option_b_de": "Einmal hören reicht völlig aus.",
+        "option_b_en": "Hearing it once is perfectly sufficient.",
+        "option_c_de": "Immer genau 50 Mal.",
+        "option_c_en": "Always exactly 50 times.",
+        "option_d_de": "Hunderte Male.",
+        "option_d_en": "Hundreds of times.",
+        "video_option_a": "",
+        "video_option_b": "",
+        "video_option_c": "",
+        "video_option_d": "",
+        "correct_answer": "D"
+    }
+},
+{
+    "model": "content.quizquestion",
+    "pk": 79,
+    "fields": {
+        "step": 54,
+        "question_video": "",
+        "question_text_de": "Ab wann können Babys Stimmen voneinander unterscheiden und den Rhythmus der Sprache bemerken?",
+        "question_text_en": "From what age can babies distinguish voices and perceive the rhythm of speech?",
+        "order": 1,
+        "option_a_de": "Erst nach der 10. Lebenswoche.",
+        "option_a_en": "Only after the 10th week of life.",
+        "option_b_de": "Bereits ab der Mitte der Schwangerschaft.",
+        "option_b_en": "As early as the middle of pregnancy.",
+        "option_c_de": "Ab dem ersten Lächeln",
+        "option_c_en": "From the first smile.",
+        "option_d_de": "Mit dem ersten Wort",
+        "option_d_en": "With the first word.",
+        "video_option_a": "",
+        "video_option_b": "",
+        "video_option_c": "",
+        "video_option_d": "",
+        "correct_answer": "B"
+    }
+},
+{
+    "model": "content.quizquestion",
+    "pk": 80,
+    "fields": {
+        "step": 54,
+        "question_video": "",
+        "question_text_de": "Die erste Lallphase Wann bilden Babys typischerweise erste Silbenketten wie „da-da“ und reagieren gezielt auf Geräuschquellen?",
+        "question_text_en": "When do babies typically form their first syllable chains like \"da-da\" and react purposefully to sounds?",
+        "order": 2,
+        "option_a_de": "Mit 2 Monaten.",
+        "option_a_en": "At 2 months.",
+        "option_b_de": "Ab dem 5. bis 6. Monat.",
+        "option_b_en": "From 5 to 6 months.",
+        "option_c_de": "Erst ab dem 12. Monat.",
+        "option_c_en": "Only from 12 months.",
+        "option_d_de": "Mit 3 Monaten.",
+        "option_d_en": "At 3 months.",
+        "video_option_a": "",
+        "video_option_b": "",
+        "video_option_c": "",
+        "video_option_d": "",
+        "correct_answer": "B"
+    }
+},
+{
+    "model": "content.quizquestion",
+    "pk": 81,
+    "fields": {
+        "step": 54,
+        "question_video": "",
+        "question_text_de": "Wie viele Wörter umfasst der aktive Wortschatz eines Kindes durchschnittlich am Ende des 2. Lebensjahres?",
+        "question_text_en": "How many words does a child's active vocabulary typically comprise at the end of their second year?",
+        "order": 3,
+        "option_a_de": "Etwa 50 Wörter.",
+        "option_a_en": "About 50 words.",
+        "option_b_de": "Genau 100 Wörter.",
+        "option_b_en": "Exactly 100 words.",
+        "option_c_de": "Ungefähr 300 Wörter.",
+        "option_c_en": "Approximately 300 words.",
+        "option_d_de": "Über 1.000 Wörter.",
+        "option_d_en": "Over 1,000 words.",
+        "video_option_a": "",
+        "video_option_b": "",
+        "video_option_c": "",
+        "video_option_d": "",
+        "correct_answer": "C"
+    }
+},
+{
+    "model": "content.quizquestion",
+    "pk": 82,
+    "fields": {
+        "step": 54,
+        "question_video": "",
+        "question_text_de": "In welchem Alter stellen Kinder meist viele „Warum“-Fragen und nutzen eine weitgehend richtige Wortstellung?",
+        "question_text_en": "At what age do children typically ask many \"why\" questions and use largely correct word order?",
+        "order": 4,
+        "option_a_de": "Mit 18 Monaten.",
+        "option_a_en": "At 18 months.",
+        "option_b_de": "Mit 2 Jahren.",
+        "option_b_en": "At 2 years.",
+        "option_c_de": "Zwischen 3 und 4 Jahren.",
+        "option_c_en": "Between 3 and 4 years.",
+        "option_d_de": "Erst ab 6 Jahren.",
+        "option_d_en": "Only from 6 years onwards.",
+        "video_option_a": "",
+        "video_option_b": "",
+        "video_option_c": "",
+        "video_option_d": "",
+        "correct_answer": "C"
+    }
+},
+{
+    "model": "content.quizquestion",
+    "pk": 83,
+    "fields": {
+        "step": 54,
+        "question_video": "",
+        "question_text_de": "Bis zu welchem Alter gilt Lispeln (Schwierigkeiten bei Zischlauten wie „s“) als völlig normaler Teil der Entwicklung?",
+        "question_text_en": "Up to what age is lisping (difficulty with sibilant sounds like \"s\") considered a completely normal part of development?",
+        "order": 5,
+        "option_a_de": "Bis zum 3. Lebensjahr.",
+        "option_a_en": "Up to age 3.",
+        "option_b_de": "Bis zum 4. Lebensjahr.",
+        "option_b_en": "Up to age 4.",
+        "option_c_de": "Bis zum 6. Lebensjahr.",
+        "option_c_en": "Up to age 6.",
+        "option_d_de": "Nur bis zum 2. Lebensjahr.",
+        "option_d_en": "Only up to age 2.",
+        "video_option_a": "",
+        "video_option_b": "",
+        "video_option_c": "",
+        "video_option_d": "",
+        "correct_answer": "C"
+    }
+},
+{
+    "model": "content.quizquestion",
+    "pk": 84,
+    "fields": {
+        "step": 54,
+        "question_video": "",
+        "question_text_de": "Handeln und Sprechen Was ist das Ziel, wenn Eltern ihre eigenen Aktivitäten sprachlich begleiten (z. B. „Ich wasche deine Hände“)?",
+        "question_text_en": "What is the goal when parents verbally accompany their own activities (e.g., \"I'm washing your hands\")?",
+        "order": 6,
+        "option_a_de": "Das Kind soll schneller gehorchen.",
+        "option_a_en": "The child should obey more quickly.",
+        "option_b_de": "Es entsteht eine Verknüpfung zwischen Wort, Handlung und Bedeutung.",
+        "option_b_en": "A connection is created between word, action, and meaning.",
+        "option_c_de": "Das Kind soll dadurch früher sauber werden.",
+        "option_c_en": "The child should become toilet trained earlier.",
+        "option_d_de": "Es dient nur der Unterhaltung des Kindes.",
+        "option_d_en": "It serves only to entertain the child.",
+        "video_option_a": "",
+        "video_option_b": "",
+        "video_option_c": "",
+        "video_option_d": "",
+        "correct_answer": "B"
+    }
+},
+{
+    "model": "content.quizquestion",
+    "pk": 85,
+    "fields": {
+        "step": 54,
+        "question_video": "",
+        "question_text_de": "Wie reagieren Eltern am besten, wenn das Kind einen Satz grammatikalisch falsch bildet (z. B. „Auto putt“)?",
+        "question_text_en": "How should parents best react when their child forms a sentence grammatically incorrectly (e.g., \"Auto putt\")?",
+        "order": 7,
+        "option_a_de": "Den Fehler sofort korrigieren und nachsprechen lassen.",
+        "option_a_en": "Correct the error immediately and have the child repeat it.",
+        "option_b_de": "Den Fehler ignorieren.",
+        "option_b_en": "Ignore the error.",
+        "option_c_de": "Die Aussage korrekt und etwas komplexer wiederholen („Ja, das Auto ist kaputt“).",
+        "option_c_en": "Repeat the statement correctly and in a slightly more complex way (\"Yes, the car is broken\").",
+        "option_d_de": "Das Kind darauf hinweisen, dass es falsch gesprochen hat.",
+        "option_d_en": "Point out to the child that they spoke incorrectly.",
+        "video_option_a": "",
+        "video_option_b": "",
+        "video_option_c": "",
+        "video_option_d": "",
+        "correct_answer": "C"
+    }
+},
+{
+    "model": "content.quizquestion",
+    "pk": 86,
+    "fields": {
+        "step": 54,
+        "question_video": "",
+        "question_text_de": "Welcher Faktor ist laut den Unterlagen eine wichtige Voraussetzung für die Entwicklung von Sprachverständnis?",
+        "question_text_en": "According to the documents, which factor is an important prerequisite for the development of language comprehension?",
+        "order": 8,
+        "option_a_de": "Gemeinsames Spielen und Blickkontakt zum Kind.",
+        "option_a_en": "Playing together and making eye contact with the child",
+        "option_b_de": "Alleine spielen.",
+        "option_b_en": "Playing alone.",
+        "option_c_de": "Fersehen schauen.",
+        "option_c_en": "Watching television.",
+        "option_d_de": "Das Auswendiglernen von Listen.",
+        "option_d_en": "Memorizing lists.",
+        "video_option_a": "",
+        "video_option_b": "",
+        "video_option_c": "",
+        "video_option_d": "",
+        "correct_answer": "A"
+    }
+},
+{
+    "model": "content.taskcontent",
+    "pk": 4,
+    "fields": {
+        "step": 57,
+        "intro_de": "Toll, dass Du es so weit geschafft hast!",
+        "intro_en": "Great that you've made it this far!"
+    }
+},
+{
+    "model": "content.taskcontent",
+    "pk": 5,
+    "fields": {
+        "step": 45,
+        "intro_de": "-\tDu weißt jetzt, wie die Sprachentwicklung bei Kindern typischerweise Schritt für Schritt abläuft. \r\n-\tDu hast gelernt, dass Dein Kind zunächst versteht und später erst selbst Wörter spricht. \r\n-\tDu kennst den Sprachbaum und hast erfahren, dass man bei der Sprachentwicklung die drei Bereiche Lautbildung (Artikulation), Wortschatz und Grammatik unterscheidet.\r\n-\tDu hast erfahren, wie wichtig es für Dein Kind ist, sich mit Menschen und echten Gegenständen zu beschäftigen, um seine Fähigkeiten weiterzuentwickeln.\r\n-\tDu hast in dem Bild des Sprachbaums gesehen, dass Du als wichtigste Bezugsperson durch Dein Verhalten die Sprachentwicklung Deines Kindes unterstützen kannst.",
+        "intro_en": "- You now know how language development typically progresses step by step in children.\r\n- You have learned that your child first understands words and only later speaks them themselves.\r\n- You are familiar with the language tree and have learned that language development can be divided into three areas: articulation, vocabulary, and grammar.\r\n- You have learned how important it is for your child to interact with people and real objects in order to develop their skills.\r\n- You have seen in the image of the language tree that, as the most important caregiver, you can support your child's language development through your behavior."
+    }
+},
+{
+    "model": "content.taskcontent",
+    "pk": 6,
+    "fields": {
+        "step": 53,
+        "intro_de": "Wie schön, dass Du wieder dabei bist!",
+        "intro_en": "How wonderful to have you back!"
+    }
+},
+{
+    "model": "content.tasksection",
+    "pk": 5,
+    "fields": {
+        "task_content": 57,
+        "order": 1,
+        "header_de": "Jetzt bist Du dran!",
+        "header_en": "Now it is your turn!",
+        "body_de": "Beschäftige dich in der nächsten Woche jeden Tag 10 Minuten bewusst mit deinem Kind. Ist Dein Kind am Anfang der Sprachentwicklung nutze bewusst die Methode „Handeln und Sprechen“, nutzt es schon 2-Wortäusserungen nutze bewusst die Methode „richtig wiederholen, nicht korrigieren“.",
+        "body_en": "Spend 10 minutes every day next week consciously engaging with your child. If your child is at the beginning of their language development, consciously use the “act and speak” method; if they are already using two-word phrases, consciously use the “repeat correctly, don't correct” method."
+    }
+},
+{
+    "model": "content.tasksection",
+    "pk": 6,
+    "fields": {
+        "task_content": 45,
+        "order": 1,
+        "header_de": "Jetzt bist Du dran!",
+        "header_en": "Now it is your turn!",
+        "body_de": "a)\tÜberlege, in welcher Zeit des Tages Du Dich 15 Minuten ungestört und ohne Stress mit Deinem Kind beschäftigen kannst. Notiere diese Zeit im Tagebuch „Besondere Sprachmomente“, z.B. unsere 15 Minuten nach dem Frühstück / nach der Kita / nach dem Abendessen/ nach dem Zähneputzen/ vor dem Ins-Bett-Gehen/… . Versuche in der kommenden Woche genau in dieser Zeit 15 Minuten mit Deinem Kind zu spielen, zu bauen oder ein Bilderbuch anzusehen. Halte Deine Erfahrungen im Tagebuch „Besondere-Sprachmomente“ fest: Was hat Euch besonderen Spaß gemacht? Bei welcher Aktivität (Albern beim Baden oder Waschen, Quatsch machen beim Wickeln, Ansehen eines Bilderbuchs, mit Bausteinen bauen,…) \r\nb)\t[Liste „Vorläuferfähigkeiten“/Kommunikative Fähigkeiten“ evtl. mit ins Wörterbuch integrieren]: \r\nc)\tGehe zum „Wörterbuch“: Kreuze an, wie Dein Kind reagiert, wenn Du mit ihm sprichst. Notiere danach alle Wörter, die Dein Kind selbst schon spricht.",
+        "body_en": "a) Think about what time of day you can spend 15 minutes with your child without being disturbed or stressed. Write this time down in your “Special Language Moments” diary, e.g., our 15 minutes after breakfast/after daycare/after dinner/after brushing teeth/before bedtime/etc. Try to spend 15 minutes playing, building, or looking at a picture book with your child at this exact time during the coming week. Record your experiences in the “Special Language Moments” diary: What did you enjoy most? Which activity (fooling around while bathing or washing, playing around while changing diapers, looking at a picture book, building with blocks, etc.)? \r\nb)\t[List “Precursor Skills”/“Communicative Skills” and possibly integrate it into the dictionary]: \r\nc)    Go to the “Dictionary”: Check how your child reacts when you talk to them. Then write down all the words your child already says themselves."
+    }
+},
+{
+    "model": "content.tasksection",
+    "pk": 7,
+    "fields": {
+        "task_content": 53,
+        "order": 1,
+        "header_de": "Jetzt bist Du dran!",
+        "header_en": "Now it is your turn!",
+        "body_de": "1.) Fülle den Fragebogen („Frakis / SBE2KT“) aus und überlege Dir, welche Meilensteine der Sprachentwicklung Dein Kind bereits erreicht hat. \r\n2.) Beobachte dein Kind in der nächsten Woche in drei Situationen (z. B. Kita, Spielplatz, zu Hause, bei den Großeltern). Wann spricht es mehr, wann weniger? Wo fühlt es sich wohl? Notiere deine Beobachtungen unter „besondere Sprachmomente“",
+        "body_en": "1.) Fill out the questionnaire (“Frakis / SBE2KT”) and think about which milestones in language development your child has already reached. \r\n2.) Observe your child in three situations over the next week (e.g., daycare, playground, at home, at their grandparents' house). When do they talk more, when less? Where do they feel comfortable? Write down your observations under “special language moments.”"
+    }
+}
+]
